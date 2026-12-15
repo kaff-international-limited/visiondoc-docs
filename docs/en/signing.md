@@ -1,34 +1,38 @@
-<p class="kicker">Signatures</p>
+<p class="kicker">Workspace · Signing &amp; Share</p>
 
 # Signing
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/19-signing.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/19-signing.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/04-signing-and-shares-poster.png" src="../assets/tutorials-2026-12/04-signing-and-shares.mp4"></video>
+  <figcaption>Watch how Signing filter tabs (All, Active, Cancelled) and Share Management work</figcaption>
 </figure>
 
-**Signing** is the first item under Workspace. It lists signature requests that are still open.
+**Signing** sits under **Workspace → Signing & Share → Signing**. It tracks external and internal e-signature requests across your company so you can send reminders, resend links, or cancel requests without opening each document.
 
 <figure class="shot">
-  <img src="assets/signing.png" alt="Signing page with no pending signature requests">
-  <figcaption>Nothing is waiting for a signature.</figcaption>
+  <img src="assets/signing.png" alt="Signing page showing All, Active, and Cancelled filter tabs and Pending signatures table">
+  <figcaption>Signing inbox with All, Active, and Cancelled filter tabs and Status badges.</figcaption>
 </figure>
 
-The line under the title says **Who has not signed yet — send a reminder or resend the link without opening the job. Requested people can cancel.**
+## End-to-end signing flow
 
-The table is **Pending signatures**.
+1. **Send for e-Sign**:
+   - Open any document in **Drive** and click **Request e-Sign** (or trigger an external signature step from [Workflow designer (Beta)](workflow-designer.md) or a [Drop-off link](drive-dropoff.md) with **Then request e-sign**).
+   - Add one or more signers (name and email). When sent, VisionDoc delivers a concise, branded e-sign invitation email and shows a confirmation toast naming the recipient email addresses (`Signing links e-mailed (...)`).
+2. **Filter by status in Signing**:
+   - Use the top-right tabs — **All (N)**, **Active (N)**, and **Cancelled (N)** — to focus on open requests or inspect cancelled/declined ones.
+3. **Remind, Resend, or Cancel**:
+   - Use **Actions** on any **Active** row to send a reminder email, resend the signing link, or **Cancel** the request. Cancelled or declined requests automatically move into the **Cancelled** tab.
+
+## Columns in Pending signatures
 
 | Column | What it shows |
 |---|---|
-| Title | The document |
-| Not signed | Who still has to sign |
-| Sent | When the request went out |
-| Last reminder | The last time a reminder was sent |
-| Expiry | When the request ends |
-| Actions | Remind, resend, or cancel |
+| **Title** | Document or signature request title |
+| **Status** | Current request state (`Active`, `Cancelled`, or `Declined`) |
+| **Not signed** | Signer email addresses still pending signature |
+| **Sent & Last reminder** | When the invitation and most recent reminder went out |
+| **Expiry** | Deadline after which the signing link expires |
+| **Actions** | **Remind**, **Resend**, or **Cancel** |
 
-An empty list says **No pending signature requests.** You only see requests for your company.
-
-A customer was asked to sign a quotation on Monday. By Wednesday their name is still under **Not signed**. Open **Signing**, find that row, and send a reminder from **Actions**. You do not have to open the file. When they sign, the row leaves this list. If the date in **Expiry** has passed, send a new request instead of another reminder.
-
-A drop-off link can also ask for a signature after someone uploads. That option is **Then request e-sign**. The file stays on this page until everyone named on it has signed.
+To audit or revoke external document share links and guest drop-off links, open **[Share management](share-management.md)** right below **Signing**.

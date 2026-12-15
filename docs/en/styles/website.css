@@ -581,3 +581,36 @@ body {
     padding: 4px 8px;
   }
 }
+
+
+/* Beta badges and callouts (Dec 2026) */
+.badge-beta {
+  display: inline-block;
+  vertical-align: middle;
+  margin-left: 8px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+.beta-note {
+  margin: 14px 0 20px;
+  padding: 14px 18px;
+  border-left: 4px solid #d97706;
+  border-radius: 10px;
+  background: #fffbeb;
+  color: #78350f;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.beta-note strong {
+  color: #78350f;
+}

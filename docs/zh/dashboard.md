@@ -3,65 +3,40 @@
 # 圖表報告
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/03-dashboard.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/03-dashboard.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/05-ai-usage-and-drive-poster.png" src="../assets/tutorials-2026-12/05-ai-usage-and-drive.mp4"></video>
+  <figcaption>觀看實機操作短片：由圖表報告進入 AI Token 使用量及文件庫</figcaption>
 </figure>
 
-這是登入後的第一頁。中文畫面的副題仍然是英文：**Workspace activity and usage at a glance**。意思是一眼看到公司在做甚麼、用了多少。
+登入後首先進入 **圖表報告（Dashboard）**，掌握工作區的最新用量與待辦工作。
 
 <figure class="shot">
-  <img src="assets/dashboard.png" alt="圖表報告，有儲存空間、讀取頁數、代幣、五份文件和三個工作數目">
-  <figcaption>儲存空間幾乎是空的。三份文件在等。</figcaption>
+  <img src="assets/dashboard.png" alt="圖表報告頁面，顯示儲存空間、AI 閱讀頁數、預估已用 AI Token 與查看使用量按鈕、已存文件數及工作統計">
+  <figcaption>圖表報告頂部摘要卡提供「查看使用量」及「檢視所有文件」捷徑。</figcaption>
 </figure>
 
-## 三個分頁
+## 頂部三個切換分頁
 
-| 分頁 | 去哪裡 |
+| 分頁 | 用途 |
 |---|---|
-| Dashboard | 這一頁。中文畫面這個分頁仍然是英文 |
-| Tasks | 和 Inbox & outbox 同一張清單。等你處理的工作 |
-| Workflows | 你可以開始的流程。和 Start workflow 是同一頁 |
+| **圖表報告（Dashboard）** | 目前的總覽畫面 |
+| **待辦（Tasks）** | 直接前往 [收件匣與寄件匣](inbox.md) 查看待你批核的工作 |
+| **流程（Workflows）** | 查看及發起可用流程，等同 [啟動流程](start-workflow.md) |
 
-選中的是 **Dashboard**。
+## 使用量（Usage）
 
-## 用量
+管理員可在此查閱全公司的共享容量與訂閱期限；任何已登入同事均可點擊 **查看使用量（View usage）** 檢視 AI 明細：
 
-**用量** 是分頁下面那張卡。英文畫面寫 **Usage**。管理公司的人看得到數字。其他人看到 **Workspace administrators can view usage and subscription details.**
+- **儲存空間（Storage）** — 全公司共用的已用儲存空間及配額上限。
+- **AI 閱讀頁數（AI Reading Pages）** — 系統累計已完成 OCR 辨識的文件頁數。
+- **預估已用 AI Token（Estimated AI Token Used）** — 累計用於 AskAI、OCR 擷取、eForm、流程及規則的 AI Token 數。按 **查看使用量（View usage）** 即可開啟 **[AI Token 使用量](ai-usage.md)** 圓餅圖與最近請求紀錄。
+- **已存文件（Stored documents）** — 文件庫內的檔案總數（不計資料夾本身）。按 **檢視所有文件** 前往 [文件庫](drive.md)。
 
-### 儲存空間
+## 工作（Jobs）
 
-**Storage** 寫 **0.00 GB / 10.00 GB**。第一個數字是檔案用了多少空間。第二個數字是公司可以用多少。下面的橫條顯示用了多少。這裡是空的。
+下方三張卡片均可點擊跳轉至 **[收件匣與寄件匣](inbox.md)**：
 
-橫條下面寫 **10.00 GB shared across your company**。這 10 GB 是整家公司共用，不是每個人各有 10 GB。中文畫面這句仍然是英文。
-
-### 讀取頁數
-
-**AI reading pages** 寫 **2 / 500**。一頁就是 VisionDoc 從檔案讀過的一頁。這家公司可以讀 500 頁。已經讀了兩頁。
-
-### 估計用了多少
-
-**Estimated AI tokens used** 寫 **5,600**。token 是 AI 讀到的一小段文字。5,600 是公司大概用了多少。
-
-下面寫 **No configured limit**。中文畫面這句是 **未設定上限**。沒有上限，所以 5,600 不是「一共幾多裡面的幾多」。橫條保持灰色。
-
-### 已儲存文件
-
-**已儲存文件** 寫 **5**。英文畫面寫 **Stored documents**。下面寫 **Files in the library. Folders are not included.** 像 Invoice 這種資料夾不算。裡面的 PDF 才算。
-
-**查看所有文件** 打開文件庫。英文畫面寫 **View all documents**。
-
-## 工作
-
-**Jobs** 是用量卡下面的標題。一件工作就是公司送進來要讀的一份檔案。中文畫面這個標題仍然是英文。
-
-**View all jobs** 打開完整清單。那一頁的標題是 **Jobs**。下面寫 **Document processing job list · click a row for a quick preview.** 中文副題是 **文件處理工作列表 · 點擊列可快速預覽**。
-
-下面有三張卡。每張卡都打開 Inbox & outbox。
-
-| 卡 | 這張圖 | 數字是甚麼 |
-|---|---|---|
-| Pending | 3 | 還要人看的檔案。VisionDoc 已經讀完 |
-| Processing | 0 | VisionDoc 還在讀的檔案。檔案一進來就讀完，所以這個數字停留在 0 |
-| Submitted | 3 | 在 Pending 等了超過一天的檔案 |
-
-這三個名稱在中文畫面仍然是英文。這張圖的 **Pending** 和 **Submitted** 都是 3。每一份在等的檔案都等了超過一天。按 **Pending** 或 **Submitted** 打開它們。按 **查看所有文件** 去文件庫看那五份檔案。
+| 卡片 | 數字意思 |
+|---|---|
+| **待處理（Pending）** | 正等待你審批或處理的項目數 |
+| **處理中（Processing）** | 系統正在辨識或運行的工作數 |
+| **已提交（Submitted）** | 由你發起提交的流程項目數 |

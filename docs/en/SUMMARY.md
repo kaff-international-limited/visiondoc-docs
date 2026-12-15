@@ -8,9 +8,11 @@
 ## Overview
 
 * [Dashboard](dashboard.md)
+    * [AI token usage](ai-usage.md)
 * [Drive](drive.md)
     * [Filter](drive-filter.md)
-    * [List and grid](drive-view.md)
+    * [List, grid, and custom columns](drive-view.md)
+    * [Online Office editing](drive-online-editing.md)
     * [Type](drive-sort.md)
     * [Paste](drive-paste.md)
     * [Reports](drive-reports.md)
@@ -24,13 +26,15 @@
 * [Start workflow](start-workflow.md)
 * [Inbox & outbox](inbox.md)
 * [Application folder](application-folder.md)
-* [E-form designer](eform-designer.md)
-* [Workflow designer](workflow-designer.md)
+* [eForm Engine (Beta)](eform-engine.md)
+* [E-form designer (Beta)](eform-designer.md)
+* [Workflow designer (Beta)](workflow-designer.md)
 
 ## Workspace
 
 * [Signing](signing.md)
-* [Rules](rules.md)
+* [Share management](share-management.md)
+* [Rules & triggers](rules.md)
 * [Audit](audit.md)
 * [People & access](people.md)
 * [Permissions: who can do what](permissions.md)

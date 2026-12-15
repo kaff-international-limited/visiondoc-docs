@@ -7,34 +7,19 @@
   <figcaption>Watch the video</figcaption>
 </figure>
 
-**People & access** is who can sign in, what they are allowed to do, and which group they are in. The line under the title says **Who can sign in, what their role allows, which group they are in**.
+**People & access** controls who can sign in, their roles, their department **Groups**, their job **Titles**, and optional upload quotas.
 
 <figure class="shot">
-  <img src="assets/people.png" alt="People and access, cropped above the person rows">
-  <figcaption>Groups and titles. People's names are not in this picture.</figcaption>
+  <img src="assets/people.png" alt="People and access showing Groups and Titles">
+  <figcaption>Manage people, department groups, and job titles in one place.</figcaption>
 </figure>
 
-**New group** and **Add person** are at the top right.
+## People, Groups, and Titles — and how workflows & triggers use them
 
-| Tab | What it is |
-|---|---|
-| People | 6 people in this picture |
-| Groups | 2 groups in this picture |
-| Custom Roles | Roles you add |
-| Role Masking | What each role is allowed to see |
-| Watermark | A mark added when a file is sent out |
-| Retention & Legal Hold | How long files stay. See [Retention](retention.md) |
-| Usage | Storage and reading for this company |
+Setting up **Groups** and **Titles** in **People & access** powers multi-recipient routing across VisionDoc:
 
-**Groups** says **Create departments here, then tick them on each person.** The chips are **All people**, **IT · 0**, and **Sales · 2**. The box reads **New group name…**.
+- **Groups** *(departments or teams, such as `Sales`, `Accounting`, `IT`)* — Create groups here and tick them on each person. You can then assign approval steps in **[Workflow designer (Beta)](workflow-designer.md)** or email reminders in **[Rules & triggers](rules.md)** to an entire group.
+- **Titles** *(job functions, such as `Dept Head`, `Finance Manager`, `Accountant`)* — Create titles here and tick them on the people who hold them. Workflows and triggering rules can route directly by title so you only update **People & access** when staff change roles.
+- **Spreadsheet import, email editing & upload quotas** — Administrators can add users individually, batch-import accounts from an Excel/CSV spreadsheet, update a user's email address, and configure upload quotas.
 
-**Titles** says **Role titles only (Dept Head, Accountant). Create them here, then tick them on each person.** The picture has **Dept Head · 1**.
-
-The table columns are **Name**, **Role**, **Title**, **Group**, **Named user**, and **Actions**. The search box reads **Search by name, email or role…**. Beside it, the picture says **All people · 6** and **Named users · 6**.
-
-Two people work in sales, so the group shows **Sales · 2**. Type a new department in **New group name…** and click **New group**. Then tick it on each person. **Dept Head · 1** means one person already has that title. Add another title, click **Add title**, and tick it on the person who should have it.
-
-To give someone the **Admin** role, or to take it away, see [Change the admin](change-admin.md).
-
-
-For step-by-step role assignment, Union/Intersect, individual overrides and folder/file access, read [Permissions: who can do what](permissions.md). For sensitive values, read [PII and role masking](pii.md).
+To promote or replace a workspace administrator, see [Change the admin](change-admin.md). For effective permission rules (`Union` / `Intersect`), custom roles, and folder ACLs, see [Permissions: who can do what](permissions.md) and [PII and role masking](pii.md).

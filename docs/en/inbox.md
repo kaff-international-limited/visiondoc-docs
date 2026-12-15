@@ -7,26 +7,27 @@
   <figcaption>Watch the video</figcaption>
 </figure>
 
-**Inbox & outbox** is the list of work that is already moving. The title is **Workflow inbox & outbox**. The line under it says **Incoming approvals, submitted work, and decisions in one place.**
+**Inbox & outbox** tracks every approval workflow in progress or completed. The subtitle reads **Incoming approvals, submitted work, and decisions in one place.**
 
 <figure class="shot">
-  <img src="assets/inbox.png" alt="Workflow inbox with Waiting for you selected and an empty list">
-  <figcaption>Waiting for you is selected. Nothing needs approval.</figcaption>
+  <img src="assets/inbox.png" alt="Workflow inbox with Waiting for you selected">
+  <figcaption>Filter across All visible, Waiting for you, Submitted by you, and Processed by you.</figcaption>
 </figure>
 
-Four numbers sit across the top. In the picture they are:
+## How approvals move through Inbox & outbox
 
-| Count | In the picture |
+1. **Automatic notification** — When a workflow reaches a stage assigned to your role, user account, group, or job title, the badge count next to **Inbox & Outbox** increases and VisionDoc emails a branded notification link (unless email notifications were turned off on that step or muted by you).
+2. **Review & decide (`Waiting for you`)** — Open the item to inspect the attached document, extracted fields, or submitted [eForm Engine (Beta)](eform-engine.md) answers and AI review flags. Approve, return/reject with comments, or complete your assigned reviewer decision. Once acted on, **Waiting for you** drops by one and **Processed by you** goes up by one.
+3. **Track or stop (`Submitted by you`)**:
+   - **Withdraw** — If you submitted a request by mistake or need to revise it before final completion, use **Withdraw** on your pending submission. Withdrawn and stopped items remain preserved in processed history with clear status flags for auditability.
+   - **Terminate** — Authorized administrators/approvers can **Terminate** a stuck or superseded workflow instance with an audited status flag.
+   - **Personal Trash** — Clean up personal stopped/draft items via personal workflow trash (`/workflows/trash`) without erasing company audit records.
+
+## Filtering & export
+
+| Control | What it does |
 |---|---|
-| All visible | 5 |
-| Waiting for you | 0 |
-| Submitted by you | 3 |
-| Processed by you | 1 |
-
-**Waiting for you** is selected. The list says **No approvals waiting for you.** The line under that says **Approvals assigned to you will appear here when they need your attention.** **View all records** clears that filter.
-
-**Tasks** on the dashboard opens this same list.
-
-The search box says **Search records, stages, or assignees**. **Type** starts at **All types**. **Status** starts at **All statuses**. **Created from** and **Created to** are dates. **Export CSV** downloads the list you are looking at.
-
-A manager opens **Inbox & outbox**, leaves **Waiting for you** selected, and approves the quotation. **Waiting for you** goes back to 0. **Processed by you** goes up by one. The salesperson opens the same page, clicks **Submitted by you**, and sees the three they already sent.
+| **All visible / Waiting for you / Submitted by you / Processed by you** | Quick scope counters across the top |
+| **Search records, stages, or assignees** | Instant keyword filter |
+| **Type / Status / Created from – to** | Filter by workflow type, status (including active, approved, rejected, withdrawn, or terminated), and creation date range |
+| **Export CSV** | Downloads the currently filtered workflow list (expense records also support formatted PDF/CSV export) |

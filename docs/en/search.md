@@ -7,21 +7,23 @@
   <figcaption>Watch the video</figcaption>
 </figure>
 
-**Search** in the left menu looks through all your company's files, not just the folder you have open.
+**Search** in the left menu searches across all folders you have permission to view in your company workspace.
 
 <figure class="shot">
   <img src="assets/search.png" alt="Search window with Name, Content, and Tag">
-  <figcaption>Search by name, by the words inside a file, or by a tag.</figcaption>
+  <figcaption>Search by filename, OCR document content, or tags.</figcaption>
 </figure>
 
-Type in **Search by name, content, or tag…**. Then pick one of these:
+Type in **Search by name, content, or tag…** and filter by:
 
-| Choice | What it finds |
+| Mode | What it finds |
 |---|---|
-| Name | A file whose name contains the word. `invoice` finds a file named invoice |
-| Content | A word inside the PDF, even when the file name does not say it |
-| Tag | A tag someone put on the file |
+| **Name** | Files whose filename matches your query |
+| **Content** | Full-text and semantic matches inside PDFs, scanned tables, and Office documents — even when the filename does not contain the word |
+| **Tag** | Documents carrying a manual or rule-applied `#tag` |
 
-The arrows move through the results. **Open** opens the file. **esc** closes the window.
+## In-document search highlights & Ask AI history
 
-**Search files…** inside Drive is different. That box only filters the folder on the screen.
+- **Searchable PDF & scanned-table highlights** — Opening a matched PDF or scanned document highlights matched text and table cells directly inside the document preview so you can jump between occurrences.
+- **Ask AI assistant & conversation history** — Click **Ask** at the bottom right of any page to ask natural-language questions grounded in your permitted documents. You can reopen previous **Ask** threads from its built-in conversation history, and monitor AskAI token consumption in **[AI token usage](ai-usage.md)**.
+- **Folder filter vs global Search** — Note that **Search files…** inside Drive filters only the currently open folder, whereas **Search** in the left menu searches across your entire permitted library.

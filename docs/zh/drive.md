@@ -1,72 +1,40 @@
-<p class="kicker">文件</p>
+<p class="kicker">文件庫</p>
 
 # 文件庫
 
 <figure class="watch">
   <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/04-drive.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/04-drive.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <figcaption>觀看文件庫總覽短片（英文旁白及字幕）</figcaption>
 </figure>
 
-**文件庫** 是放檔案的地方。你一打開就在 **Home**。
+**文件庫（Drive）** 是公司集中存放、分類、預覽及協作編輯檔案的地方。進入後預設開啟 **Home**，內建 **Invoice**、**Quotation**、**Sales Order** 及 **垃圾桶（Rubbish Bin）**。
 
 <figure class="shot">
-  <img src="assets/drive.png" alt="文件庫 Home，上面一排按鈕，選中一份 PDF 之後下面再多一排">
-  <figcaption>Home 開著。選中一份 PDF，所以第二排按鈕出現了。</figcaption>
+  <img src="assets/drive.png" alt="文件庫 Home 畫面，顯示左側資料夾樹及頂部操作按鈕">
+  <figcaption>文件庫左側為資料夾樹，頂部為檢視、欄位與上傳工具列。</figcaption>
 </figure>
 
-左邊是資料夾。上面的 **搜尋檔案…** 只篩你正在看的資料夾。左邊選單的 **搜尋** 會找所有資料夾。
+## 頂部工具列
 
-這張圖的清單是 **esign_signed**，然後 **Home**，然後 **inbox**。**Home** 開著，所以下面有 **Invoice**、**Quotation** 和 **Sales Order**。Home 上的 **1** 是這個資料夾裡選中了多少項。
-
-## 上面一排
-
-這些按鈕在資料夾名稱的右邊。在 Home，名稱就是 **Home**。Home 開著的時候，沒有 **新增資料夾**。每個按鈕有自己的一頁。
-
-| 按鈕 | 頁 |
+| 按鈕 | 功能說明 |
 |---|---|
-| 放大鏡 | [篩選](drive-filter.md) |
-| 清單圖示 | [清單和格狀](drive-view.md) |
-| 類型 | [類型](drive-sort.md) |
-| 貼上 | [貼上](drive-paste.md) |
-| 報表 | [報表](drive-reports.md) |
-| 交件連結 | [交件連結](drive-dropoff.md) |
-| 上傳資料夾 | [上傳資料夾](drive-upload-folder.md) |
-| 上傳文件 | [上傳文件](drive-upload.md) |
+| **放大鏡** | [篩選](drive-filter.md) 目前資料夾內的檔案 |
+| **清單／格狀檢視 與 修改欄位** | 切換檢視模式，並將擷取欄位加為表格列 — 詳見 [清單、格狀與自訂欄位](drive-view.md) |
+| **類型** | 排序檔案 — 詳見 [類型](drive-sort.md) |
+| **貼上** | 貼上已複製或剪下的檔案 — 詳見 [貼上](drive-paste.md) |
+| **新增資料夾** | 在 `Invoice`、`Quotation` 或 `Sales Order` 內建立子資料夾 |
+| **報表** | 檢視該資料夾的統計報表 — 詳見 [報表](drive-reports.md) |
+| **交件連結** | 建立免登入上傳連結供外部交件 — 詳見 [交件連結](drive-dropoff.md) 及 [分享管理](share-management.md) |
+| **上傳資料夾 / 上傳文件** | 批次匯入資料夾或單據 — 詳見 [上傳資料夾](drive-upload-folder.md) 及 [上傳文件](drive-upload.md) |
 
-## 選中檔案之後
+## 選取檔案與右鍵選單重點功能
 
-選中檔案或資料夾，就多出第二排。一項會顯示檔名。箭嘴打開清單。多過八項的時候，清單裡有一個框寫 **Find in selection**。某一行的 ✕ 拿掉那一項。同一個資料夾選了多份，會顯示數目，例如 **已選 3 項**。
+勾選一個或多個項目，或在資料夾／檔案上 **按滑鼠右鍵** 即可執行：
 
-| 按鈕 | 做甚麼 |
-|---|---|
-| 檔名 | 選中的檔案。這張圖是一份 PDF |
-| 複製 | 複製它。打開一個資料夾再按 **貼上**。原本那份留在原位。英文畫面寫 **Copy** |
-| 移動至… | 剪下它。打開一個資料夾再按 **貼上**。檔案就搬進那個資料夾。英文畫面寫 **Move to…** |
-| 貼上 | 和上面一排的貼上是同一個 |
-| 刪除 | 先問一次。檔案會問是不是移到 rejected。確認之後就移過去。**Home**、**Invoice**、**Quotation**、**Sales Order** 不能刪。頁面寫 **系統資料夾（inbox、approved…）無法刪除。** 可以刪的資料夾會連裡面的東西一起刪走，而且不能復原 |
-| 重新命名 | 只選中一項，而且不是 **Home**，才會出現。框的標題是 **重新命名**，問 **新檔名：** |
-| 下載 | 把檔案存到你的電腦 |
-| 匯出 | 打開選單。**CSV（.csv）** 和 **Excel（.xlsx）** 是 VisionDoc 已經讀過的資料。選中的檔案都還沒讀過，頁面寫 **請選擇已處理的文件。** |
-| 權限 | 只選中一項才出現。打開 **資料夾權限** |
-| 重新讀取資料夾 | 管理公司的人看得到。面板標題是 **重新讀取這個資料夾**。它數這個資料夾和下面資料夾裡的文件。**重新讀取** 會換掉文字、分類、抽出的欄位和標籤。**取消** 關掉面板 |
-| 詢問這些文件 | 綠色按鈕。把選中的檔案交給詢問。它們都還沒讀過，頁面寫 **請選擇已處理的文件。** |
-| ✕ | **取消全選**。第二排消失 |
-
-選中兩份或更多 VisionDoc 已經讀過的檔案，**Rename with AI** 會出現在 **重新命名** 和 **下載** 中間。它給每份檔案一個建議名稱。你確認之前不會改名。這張圖只選了一份，所以沒有這個按鈕。
-
-## 資料夾
-
-每家公司一開始都是同樣的資料夾。
-
-| 資料夾 | 位置 | 你可以做甚麼 | 例子 |
-|---|---|---|---|
-| Home | 在文件庫 | 不能刪，也不能改名 | 打開文件庫就在這裡 |
-| Invoice | 在 Home | 不能刪 | 那張訂單的發票 |
-| Quotation | 在 Home | 不能刪 | 營業員寄給客戶的報價 |
-| Sales Order | 在 Home | 不能刪 | 客戶確認之後的銷售訂單 |
-
-你可以在 **Invoice**、**Quotation** 和 **Sales Order** 裡面加資料夾。打開這三個其中一個，上面一排就有 **新增資料夾**。框的標題是 **新資料夾**。名稱可以用字母、數字、連字號和底線。**建立** 就做好。例如 `Quotation / 2026` 放今年的報價。
-
-不能直接在 **Home** 裡面加資料夾，也不能在 **Home** 旁邊加。頁面寫 **This folder level is fixed. Add a subfolder under Invoice, Quotation, Sales Order.**
-
-檔案留多久是另一頁，[記錄保留](retention.md)。
+- **查看詳細資料與擷取準確度 %** — 雙擊檔案開啟右側預覽抽屜（支援可搜尋 PDF 文字、縮放旋轉、**請求電子簽署**、**轉換為 Office 文件**、**權限** 及 **保留期限**），再按 **查看詳細資料** 檢視帶有 **[擷取準確度 % 徽章](drive-view.md)** 的擷取欄位、版本紀錄、流程、稽核及對外分享。
+- **線上編輯（Edit online）** — 直接於瀏覽器分頁協作編輯 Word、Excel 及 PowerPoint 檔案並自動累計版本 — 詳見 **[線上編輯 Office 文件](drive-online-editing.md)**。
+- **觸發（Trigger）** *(管理員)* — 在任何資料夾或檔案按右鍵選 **觸發**，即可為其建立排程 **[觸發規則（Triggering Rule）](rules.md)**（例如新單據入夾通知或到期前 AI 起草品牌化提醒電郵）。
+- **保留期限（Keep period）** *(管理員)* — 設定該檔案／資料夾的保存期或接受 AI 保存期建議 — 詳見 **[記錄保留](retention.md)**。
+- **複製 / 移動至… / 重新命名 / 用 AI 重新命名** — 同時選取兩份或以上已辨識檔案時，可使用 **用 AI 重新命名** 預覽建議檔名。
+- **下載 / 匯出（CSV 及 Excel）** — 下載檔案（自動套用公司的 [浮水印](watermark.md) 與 [PII 與角色遮蔽](pii.md) 規則），或將已擷取欄位匯出為試算表。
+- **就這些詢問（Ask about these）** — 將所選檔案直接送入右下角 **詢問（Ask）** 助手進行問答分析。

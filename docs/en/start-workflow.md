@@ -3,19 +3,26 @@
 # Start workflow
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/14-start-workflow.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/14-start-workflow.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/02-workflow-designer-poster.png" src="../assets/tutorials-2026-12/02-workflow-designer.mp4"></video>
+  <figcaption>Watch how published workflows appear on Start Workflow and launch</figcaption>
 </figure>
 
-**Start workflow** is the first item in the Workflow menu. It opens **Workflows**. The line under the title says **Choose a workflow to get started.**
+**Start Workflow** is the first item under **Workflow** in the left menu (and the **Workflows** tab on the Dashboard). The subtitle reads **Choose a workflow to get started.**
 
 <figure class="shot">
-  <img src="assets/start-workflow.png" alt="Workflows page with an empty list">
-  <figcaption>No workflow is set up yet, so the list is empty.</figcaption>
+  <img src="assets/start-workflow.png" alt="Start Workflow page showing E-Expense and custom Published workflow cards">
+  <figcaption>Built-in E-Expense alongside custom Published workflows created in Workflow Designer (Beta).</figcaption>
 </figure>
 
-The same three tabs are here as on the dashboard: **Dashboard**, **Tasks**, and **Workflows**. **Workflows** is the one selected.
+## End-to-end flow: three ways a workflow starts
 
-A salesperson has a quotation PDF in **Quotation** and needs a manager to approve it. They open **Start workflow**, pick the quotation workflow, and attach that PDF. The manager then sees it in **Inbox & outbox**.
+Depending on how the workflow was configured by an administrator in **[Workflow designer (Beta)](workflow-designer.md)**, clicking a card on **Start Workflow** launches one of three flows:
 
-This company has nothing in the list yet, so there is nothing to pick. An admin adds one in [Workflow designer](workflow-designer.md).
+1. **Built-in E-Expense** — Opens the **E-Expense** form where you enter claim lines, attach receipt images/PDFs, and submit for approval (with CSV/PDF export support).
+2. **Published workflow linked to an eForm** — Opens the bound form directly in **[eForm Engine (Beta)](eform-engine.md)**. When you fill, sign, and submit that form, VisionDoc automatically starts Step 1 of the approval workflow.
+3. **Published document approval workflow** — Opens the **Start workflow** dialog right on screen:
+   - Enter a clear request title or note.
+   - Pick an existing file from **Drive** (for example a quotation PDF in `Home/Quotation` or an invoice in `Home/Invoice`) or attach a document.
+   - Click **Start**. VisionDoc creates the workflow record, routes Step 1 to the configured role, user, group, title, or external signer, and sends an automatic branded notification email.
+
+Track everything you submit — or withdraw a pending request — in **[Inbox & outbox](inbox.md)**. If an admin moves a workflow to **Reserved** in **Workflow Designer (Beta)**, it is temporarily hidden from **Start Workflow** until re-published.

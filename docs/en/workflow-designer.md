@@ -1,97 +1,103 @@
-<p class="kicker">Work</p>
+<p class="kicker">Workflow · Beta</p>
 
-# Workflow designer
+# Workflow designer <span class="badge-beta">Beta</span>
+
+<div class="beta-note">
+  <strong>Beta feature.</strong> The visual node-graph <strong>Workflow designer (Beta)</strong> lets workspace administrators (<code>settings:edit</code>) design, test, publish, and reserve multi-step approval and document-processing flows without writing code. Review recipient assignments and run a <strong>Trial run</strong> before publishing a new flow to your team.
+</div>
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/18-workflow-designer.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/18-workflow-designer.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/02-workflow-designer-poster.png" src="../assets/tutorials-2026-12/02-workflow-designer.mp4"></video>
+  <figcaption>Watch how Workflow designer (Beta) works — managing Published and Reserved workflows, editing steps on the visual canvas, running a Trial run, binding an eForm, and launching from Start Workflow.</figcaption>
 </figure>
 
-**Workflow designer** is where an admin sets up an approval path. The page title is **Approval workflows**. The line under it says **Configurable multi-step, role-routed approval definitions**.
+Open **Workflow → Workflow Designer** in the left menu. At the top right, two views let you switch between managing live workflows (**Workflow list**) and building or editing a flow graph (**Designer**).
+
+---
+
+## End-to-end flow: how a workflow moves from design to approval
+
+| Stage | Where | What happens |
+|---|---|---|
+| **1. Build or AI-draft the graph** | **Workflow Designer → Designer** | Drag steps from the **Step library** onto the canvas (or describe the flow in **Design assistant**) and connect **Start → Steps → End** |
+| **2. Assign recipients & reminders** | **Step settings** (right panel) | Pick who acts at each step (**Role**, **Specific user**, **Group**, **Title**, or **External signer email**), turn on automatic email notifications, and set overdue reminder days |
+| **3. Test with Trial run** | **Trial run** | Evaluate sample JSON field values against your conditions and steps before publishing |
+| **4. Optionally bind an eForm & Publish** | **Publish…** | Link a published [eForm Engine (Beta)](eform-engine.md) template (`eform_id`) or keep it as a document approval flow, add a description, and publish |
+| **5. Start or Reserve** | **Start Workflow** or **Workflow list** | Team members launch published flows from **[Start workflow](start-workflow.md)** (or admins click **Start workflow** right on the card). Clicking **Reserve** parks a published workflow into the **Reserved** tab without losing its graph |
+| **6. Approve, sign, withdraw, or archive** | **[Inbox & outbox](inbox.md)** & **[Signing](signing.md)** | Internal assignees receive a branded email and approve/return in **Inbox & outbox**; external signers receive an e-sign link. Submitters can **Withdraw** pending requests |
+
+---
+
+## 1. Workflow list: Published vs Reserved tabs
+
+**Workflow list** organizes all company workflows into two tabs:
 
 <figure class="shot">
-  <img src="assets/workflow-designer.png" alt="New workflow on the left, and four saved workflows on the right">
-  <figcaption>The builder is empty. Four workflows are already saved.</figcaption>
+  <img src="assets/workflow-reserved.png" alt="Workflow Designer list view showing Published and Reserved tabs, with Start workflow, Reserve, and Delete buttons on each card">
+  <figcaption>Workflow list showing Published (16) and Reserved (0), with Start workflow, Reserve, and Delete on each card.</figcaption>
 </figure>
 
-The page has two cards. **New workflow** makes one. **Workflows** is the list of ones already saved. An empty list says **No workflows**.
-
-## New workflow
-
-The first box says **Describe the flow and let AI build it**. The grey example is an employment contract that needs a compliance review, and then jane@acme.com signs it. That address is an example on the screen. It is not a real account here. **AI generate** fills the name, the key, and the steps. It does not save. Check the steps, then click **Create workflow**.
-
-You can also fill the card yourself.
-
-| Box | What it is |
+| Control | What it does |
 |---|---|
-| Display name | The name people see, such as Accounts payable (dept → finance) |
-| Key | The id, such as `accounts_payable_v1` |
-| Step name | The name of this step, such as Finance approval |
-| Step type | Who acts. The three choices are below |
-| The next menu | For an inside step, the role. For an outside step, the email |
-| Add step | Another step, numbered 2, then 3 |
-| Create workflow | Save. A workflow needs a key, a name, and at least one step that has a name |
+| **Published (N)** | Active workflows that people can launch from **[Start workflow](start-workflow.md)** |
+| **Reserved (N)** | Drafts and parked workflows that are hidden from **Start workflow** while you revise or hold them |
+| **+ New workflow** | Opens a fresh **Start → Approval → End** graph in the visual **Designer** |
+| **Start workflow** *(on a card)* | Immediately launches that published workflow — either opening its linked eForm or opening the **Start workflow** file-attachment dialog |
+| **Reserve** *(on a card)* | Unpublishes the workflow from **Start workflow** and moves its full editable graph into the **Reserved** tab so you can update and re-publish it later |
+| **Delete** | Permanently removes the published workflow or reserved draft after confirmation |
 
-The line under the key says **Steps run in order. An internal step is approved in the console; an external signer gets an e-mailed signing link and needs no account.** Step 2 does not start until step 1 is done.
+---
 
-| Type | Who acts |
+## 2. Visual Designer canvas & Step library
+
+Switch to **Designer** at the top right to build or edit a workflow visually.
+
+<figure class="shot">
+  <img src="assets/workflow-designer.png" alt="Visual Workflow Designer canvas with Step library on the left, Start to Role approval to End nodes in the center, and Step settings on the right">
+  <figcaption>The visual canvas: drag steps onto connector arrows in the center, and configure recipients and email reminders on the right.</figcaption>
+</figure>
+
+Drag any step category from the left **Step library** and drop it onto a connector arrow between nodes (or click **Fit workflow** / **Zoom** to adjust the view):
+
+| Step library group | Examples of what you can place |
 |---|---|
-| Internal approval | Someone with a role on their account approves it inside VisionDoc. The roles are **compliance**, **admin**, and **uploader** |
-| External signature | An email address. That person gets a signing link and does not need a VisionDoc account |
-| JavaScript job | A short script on that step. None of the saved workflows in the picture use this |
+| **Lifecycle** | **Start** and **End** flow boundaries |
+| **Conditions** | Branch the path by matching an AI prompt, extracted field value, amount threshold, or filename |
+| **Checks** | Verify required fields or run an AI compliance check before routing to an approver |
+| **Approvals & signatures** | **Role approval**, multi-type internal review/return, or external e-signature step |
+| **Task assignment** | Assign an owner or set a stage deadline |
+| **Document processing** | Map form fields or rename the attached document automatically |
+| **Delivery & notifications** | File approved documents into a VisionDoc Drive folder or copy to a shared folder |
+| **Data & records** | Split instalments or prepare accounting ledger entries |
 
-The role is not the step name. **Department manager review** can still say **compliance** underneath. The name is the label. The role is who can approve it. Those roles are set on each person in [People & access](people.md).
+Prefer starting from plain English or Chinese? Click **✨ Design assistant** in the top bar, describe your approval rules (for example: *Invoices over HKD 50,000 go to Department Head, then Finance, then Managing Director*), review the proposed graph, and apply it to the canvas.
 
-A saved workflow is not edited in this list. To change it, make a new workflow with its own key. **Delete** removes it, so [Start workflow](start-workflow.md) can no longer offer it.
+---
 
-## Saved workflows
+## 3. Step settings: multi-type recipients & automatic emails
 
-Each saved workflow shows its name, its key, the steps in order, and **Delete**. Under each step, the first word is the role. In this picture every step is **Internal approval**.
+Click any approval node on the canvas to open **Step settings** on the right:
 
-### Sequential review (compliance → admin)
+- **Step name** — Clear stage title shown to submitters and reviewers in **Inbox & outbox** (such as `Department Head Review` or `Finance Approval`).
+- **Recipient type & Assigned recipient** — Route each step precisely to:
+  - **Role** (`compliance`, `admin`, `uploader`, or a custom role from [People & access](people.md))
+  - **User** (a specific named account in your company)
+  - **Group** (any member of a configured department/team group)
+  - **Title** (people holding a configured job title, such as `Department Head` or `Finance Manager`)
+  - **External email** (sends a guest e-signature link — no VisionDoc account needed)
+- **Email & Overdue Reminder**:
+  - Tick **Send email to assigned recipient** so VisionDoc automatically sends a branded HTML notification email as soon as the workflow reaches that step. (Recipients can mute non-security reminder emails at any time via the one-click button in the email footer.)
+  - Set **Remind if no action after (days, 0 = off)** to send automatic follow-up reminders when a stage stays pending past your SLA.
 
-Key `dlp_sequential_review_v1`.
+---
 
-| Step | Name | Who approves |
-|---|---|---|
-| 1 | Compliance review | compliance |
-| 2 | Admin approval | admin |
+## 4. Trial run, eForm binding, and Publish
 
-### Accounts payable (dept → finance)
+Before making a workflow live for the company:
 
-Key `accounts_payable_v1`. This path is for a supplier invoice.
-
-| Step | Name | Who approves |
-|---|---|---|
-| 1 | Department manager review | compliance |
-| 2 | Finance approval | admin |
-
-The first step is named for the department manager. Anyone with the compliance role can approve it. Finance approval is anyone with the admin role.
-
-### Expense application (team lead → HR/Ops → GM)
-
-Key `expense_application_v1`. This path is for the expense form.
-
-| Step | Name | Who approves |
-|---|---|---|
-| 1 | Team lead review | compliance |
-| 2 | HR / Operation Manager | compliance |
-| 3 | General Manager / Operation Manager | admin |
-
-The first two steps are both the compliance role. The step name tells them apart. The last step is the admin role.
-
-### Payment request (team lead → HR/Ops → Ops/HR → Finance → GM)
-
-Key `payment_request_v1`.
-
-| Step | Name | Who approves |
-|---|---|---|
-| 1 | Team lead review | compliance |
-| 2 | HR / Operation Manager | compliance |
-| 3 | Operation Manager / HR | compliance |
-| 4 | Finance approval | admin |
-| 5 | General Manager / Operation Manager | admin |
-
-The first three steps are the compliance role. The last two are the admin role.
-
-A quotation should go to a manager, then to the customer to sign. Display name **Quotation approval**. Key `quotation_approval_v1`. Step 1, **Manager approval**, type **Internal approval**, role **admin**. Click **Add step**. Step 2, **Customer signature**, type **External signature**, and the customer's email. Click **Create workflow**. [Start workflow](start-workflow.md) can then open it and attach the PDF from **Quotation**.
+1. Click **Trial run** in the top bar (or **Test this step** inside **Step settings**). Edit the sample JSON payload (such as `amount`, `department`, or `document_type`) and run the evaluation to verify which branch and approvers fire.
+2. Click **Save draft** to store your revision in **Reserved** (`v1`, `v2`, …) with its own shareable draft URL.
+3. Click **Publish…** when ready:
+   - Enter the **Display name** and optional **Description** shown on **[Start workflow](start-workflow.md)** cards.
+   - *(Optional)* Select a published form under **Linked eForm** (`eform_id`). When an eForm is bound, clicking this workflow in **Start workflow** opens that eForm directly and routes every submission into Step 1 of your workflow.
+   - Confirm **Publish**. Your workflow immediately appears under **Published** and on the **[Start workflow](start-workflow.md)** launcher.

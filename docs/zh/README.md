@@ -2,52 +2,52 @@
 
 <figure class="watch">
   <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/01-how-to-use-visiondoc.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/01-how-to-use-visiondoc.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <figcaption>觀看總覽短片（英文旁白及字幕）</figcaption>
 </figure>
 
-<p class="lede">VisionDoc 是公司放文件的地方。登入，看看有甚麼要你處理，文件就在文件庫。</p>
+<p class="lede">VisionDoc 是公司集中存放、辨識、審批及保護文件的地方。登入後先到圖表報告查看待辦與用量，再到文件庫處理檔案或啟動工作流程。</p>
 
 <div class="cards">
   <a class="card card-sign" href="sign-in.html">
     <strong>登入</strong>
-    <span>用公司給你的帳號。</span>
+    <span>使用公司分配給你的帳戶登入。</span>
   </a>
   <a class="card card-drive" href="drive.html">
     <strong>文件庫</strong>
-    <span>文件在 Home 裡面，分成 Invoice、Quotation 和 Sales Order。</span>
+    <span>檔案存放在 Home 下的 Invoice、Quotation 及 Sales Order，支援自訂欄位與擷取準確度 %。</span>
   </a>
   <a class="card card-flow" href="start-workflow.html">
-    <strong>工作流程</strong>
-    <span>把文件送去審批，或者看有甚麼在等你。</span>
+    <strong>工作流程與電子表單</strong>
+    <span>填寫 eForm Engine（Beta）、設計視覺化審批流程（Beta），或到收件匣批核工作。</span>
   </a>
-  <a class="card card-import" href="folder-import.html">
-    <strong>資料夾匯入</strong>
-    <span>從公司網絡上的資料夾把文件帶進來。</span>
+  <a class="card card-import" href="rules.html">
+    <strong>規則與觸發提醒</strong>
+    <span>自動歸檔新上傳文件，並排程寄出 AI 起草的品牌化提醒電郵。</span>
   </a>
 </div>
 
-打開 **[https://app.visiondoc.ai](https://app.visiondoc.ai)**。這本說明右上角的 **EN** 和 **中文** 用來轉語言。
+開啟 **[https://app.visiondoc.ai](https://app.visiondoc.ai)**。本指南右上角的 **EN**／**中文** 可隨時切換閱讀語言。
 
 <figure class="shot">
-  <img src="assets/login.png" alt="VisionDoc 登入頁">
-  <figcaption>登入頁。</figcaption>
+  <img src="assets/login.png" alt="VisionDoc 登入頁面">
+  <figcaption>登入頁面。</figcaption>
 </figure>
 
-## 左邊的選單
+## 左側選單
 
-左邊的選單有三組。
+左側選單分為三個主要部分（以及按公司啟用的模組，例如 **[eForm Engine (Beta)](eform-engine.md)**）：
 
-| 組 | 裡面有甚麼 |
+| 分組 | 內含頁面 |
 |---|---|
-| 總覽 | 圖表報告、文件庫、搜尋 |
-| 工作流程（Workflow） | 有一個箭嘴。點開之後是 Start workflow（啟動流程）、Inbox & outbox（收件匣與寄件匣）、Application folder（申請資料夾）、E-form designer（電子表單設計器）、Workflow designer（流程設計器） |
-| 工作區 | 待簽署、規則、稽核記錄、人員與權限、安全性、設定 |
+| **總覽** | [圖表報告](dashboard.md)（連 [AI Token 使用量](ai-usage.md)）、[文件庫](drive.md)、[搜尋](search.md)，以及 [eForm Engine 電子表單引擎 (Beta)](eform-engine.md) *(啟用時顯示)* |
+| **工作流程** | 點擊展開 [啟動流程](start-workflow.md)、[流程設計器 (Beta)](workflow-designer.md)（介面顯示「流程設計工具」）、[收件匣與寄件匣](inbox.md) 及 [電子表單設計器 (Beta)](eform-designer.md) |
+| **工作區** | 點擊展開 **Signing & Share**（內含 [待簽署](signing.md) 及 [分享管理](share-management.md)），以及 [規則與觸發條件](rules.md)、[稽核記錄](audit.md)、[人員與權限](people.md)、[安全性](security.md) 與 [設定](settings.md) |
 
 <figure class="shot">
-  <img src="assets/sidebar.png" alt="VisionDoc 側欄，Workflow 選單已打開">
-  <figcaption>選單。Workflow 是打開的。</figcaption>
+  <img src="assets/sidebar.png" alt="VisionDoc 左側選單，已展開工作流程及 Signing & Share">
+  <figcaption>左側選單，已展開「工作流程」及「Signing &amp; Share」。</figcaption>
 </figure>
 
-管理公司的人還看得到設定頁：E-form designer（電子表單設計器）、Workflow designer（流程設計器）、規則、人員與權限、設定。其他人只看到自己角色可以用的項目。
+負責管理公司的管理員會看到各項設定頁面（**流程設計工具**、**設計電子表格**、**規則**、**人員與權限** 及 **設定**）；一般用戶只會看到其角色獲授權的功能。
 
-太陽圖示用來轉日夜。登入頁上的 **中 繁體中文** 把那一頁轉成中文。選單最下面的門是登出。**詢問** 在每一頁的右下角。
+畫面右上角的 **系統文字大小**（`小`、`中`、`大`）可調整字體比例；左側選單底部的太陽／月亮切換深淺色介面、**EN／中** 切換系統語言、鈴鐺查看站內通知、字母頭像進入個人 [安全性](security.md)、門圖示登出。每個畫面右下角均有 **詢問（Ask）** AI 助手。

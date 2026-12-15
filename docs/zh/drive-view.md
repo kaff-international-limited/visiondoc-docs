@@ -1,22 +1,48 @@
-<p class="kicker">文件</p>
+<p class="kicker">文件庫</p>
 
-# 清單和格狀
+# 清單、格狀與自訂欄位
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/06-list-and-grid.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/06-list-and-grid.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/05-ai-usage-and-drive-poster.png" src="../assets/tutorials-2026-12/05-ai-usage-and-drive.mp4"></video>
+  <figcaption>觀看實機操作短片（含滑鼠移動示範）：在文件庫使用「修改欄位（Modify Column）」自訂清單欄位，並檢視文件欄位的擷取準確度 % 徽章</figcaption>
 </figure>
+
+文件庫支援以 **清單檢視（List View）** 或 **格狀檢視（Grid View）** 瀏覽資料夾，並可將 OCR 擷取出的結構化欄位直接加到資料夾清單上顯示。
+
+## 切換清單與格狀檢視
+
+使用文件庫頂部工具列的檢視選單，即可在 **清單檢視** 與 **格狀檢視** 之間切換，或儲存為該資料夾的 **預設資料夾檢視**。
+
+## 使用「修改欄位（Modify Column）」自訂顯示列
+
+在 **清單檢視** 下，按頂部工具列的 **修改欄位（Modify Column）**：
+
+1. **加入擷取結構欄位** — 勾選任何已設定的擷取欄位（例如 `Invoice Number`、`Company Name`、`Total Amount`、`Document Date`），即可直接在資料夾列表並列比對各份單據的數值。
+2. **調整順序或隱藏欄位** — 自由上下移動欄位次序或隱藏不常用欄位（`名稱 Name` 固定保留顯示；隱藏欄位不會刪除已儲存的擷取資料）。
+3. **標準系統欄位與版本（Version）** — 內建欄位包括 **類型**、**標籤**、**建立日期**、**建立者**、**最後更新者**、**最後更新時間**、**版本（Version）** 及 **大小**；欄位較多時表格支援平滑橫向捲動。
+4. **重設欄位（Reset columns）** — 隨時一鍵還原預設欄位組合。
+
+欄位偏好會按「已登入用戶＋公司＋個別資料夾」獨立記住。清單上顯示的擷取數值同樣嚴格遵循檔案權限及 [PII 與角色遮蔽](pii.md)（受限制數值會顯示為 `—`）。
+
+**版本（Version）** 會統計原始上傳加上每次實質內容更新（包括上傳新版本、儲存 [線上編輯 Office 文件](drive-online-editing.md) 及從版本紀錄還原）。
+
+---
+
+## 文件欄位擷取準確度 % 徽章（Extraction Accuracy %）
+
+在文件庫雙擊任何檔案開啟右側預覽抽屜，再按 **查看詳細資料（View details）** 即可並排檢視原稿預覽與右側 **Fields（擷取欄位）**。
 
 <figure class="shot">
-  <img src="assets/drive.png" alt="文件庫 Home 的卡片看法">
-  <figcaption>文件庫打開時是卡片。類型旁邊的按鈕用來換看法。</figcaption>
+  <img src="assets/drive-accuracy.png" alt="文件詳細頁面，右側每個已擷取欄位旁均顯示綠色 85% 擷取準確度徽章">
+  <figcaption>每個已擷取數值的欄位標籤旁均會顯示顏色分級的擷取準確度 % 徽章，協助覆核人員一眼識別需重點核對的欄位。</figcaption>
 </figure>
 
-文件庫打開時是卡片。資料夾卡片寫 **資料夾**。PDF 卡片寫檔案類型。英文畫面的資料夾卡片寫 **Folder**。
+每個成功擷取數值的欄位名稱旁，均會顯示顏色分級的 **擷取準確度 %** 徽章：
 
-**類型** 旁邊那個按鈕用來換看法。
+| 徽章顏色 | 準確度百分比 | 覆核建議 |
+|---|---|---|
+| **綠色** | **85% – 100%** | 高信心度辨識與欄位配對 |
+| **黃／琥珀色** | **60% – 84%** | 中等信心度 — 建議對照左側原稿預覽確認一次 |
+| **紅色** | **低於 60%** | 低信心度 — 請仔細核對原稿並按 **Edit** 手動修正 |
 
-1. 按一下，檔案變成 **清單**。
-2. 再按一下，回到 **格狀**。
-
-看卡片的時候，按鈕上的圖示是清單。看清單的時候，圖示是格狀。英文畫面寫 **List** 和 **Grid**。
+手動修改任何欄位（包括編輯多行 **明細表格／陣列欄位**）後會即時套用至該文件，即使日後按 **Re-extract fields（重新擷取）** 亦會保留你的人工修正。

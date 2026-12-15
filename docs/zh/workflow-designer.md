@@ -1,97 +1,101 @@
-<p class="kicker">工作流程</p>
+<p class="kicker">工作流程 · Beta</p>
 
-# 流程設計器
+# 流程設計器 <span class="badge-beta">Beta</span>
+
+<div class="beta-note">
+  <strong>Beta 功能說明。</strong>視覺化畫布 <strong>流程設計器（Workflow Designer · Beta，介面標題為「流程設計工具」）</strong> 讓工作區管理員（<code>settings:edit</code>）無需寫程式，即可透過拖放節點建立、試行測試、發佈及保留多步驟審批流程。正式發佈前，建議先核對每一步的收件人類型並執行 <strong>試行（Trial run）</strong>。
+</div>
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/18-workflow-designer.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/18-workflow-designer.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/02-workflow-designer-poster.png" src="../assets/tutorials-2026-12/02-workflow-designer.mp4"></video>
+  <figcaption>觀看實機操作短片（含滑鼠移動示範）：管理「已發佈」與「保留」流程、在視覺化畫布設定步驟與審批對象、執行「試行」測試、綁定 eForm，以及由「啟動流程」發起審批。</figcaption>
 </figure>
 
-**Workflow designer（流程設計器）** 是管理員設定審批路徑的地方。側欄上的名稱仍然是英文。頁面標題是 **審批流程**。下面寫 **可設定的多步驟、依角色路由的審批定義**。
+在左側選單展開 **工作流程 → 流程設計工具（Workflow Designer）**。右上角可隨時切換 **流程列表（Workflow list）** 與 **流程設計（Designer）** 兩種檢視。
+
+---
+
+## 完整運作流程：由設計到審批完成
+
+| 階段 | 位置 | 實際流程 |
+|---|---|---|
+| **1. 拖放建立或 AI 生成流程圖** | **流程設計工具 → 流程設計** | 從左側 **步驟庫** 拖動步驟放到畫布連線箭嘴上（或用 **流程設計助手** 輸入自然語言生成），串連 **開始 → 各審批／條件步驟 → 結束** |
+| **2. 設定多類型收件人與電郵提醒** | 右側 **步驟設定** | 為每一步指定審批對象（**角色 Role**、**指定用戶 User**、**群組 Group**、**職稱 Title** 或 **外部簽署電郵**），開啟自動電郵通知及逾期提醒日數 |
+| **3. 試行驗證（Trial run）** | 頂部 **試行** | 輸入測試 JSON 欄位數值（如金額、部門），即時驗證條件分流及每一步指派結果 |
+| **4. 綁定 eForm 並發佈** | 頂部 **發佈…** | 可選綁定一張已發佈的 [eForm Engine (Beta)](eform-engine.md) 表單（`eform_id`），填好流程名稱與說明後正式發佈 |
+| **5. 啟動或移至「保留」** | **[啟動流程](start-workflow.md)** 或 **流程列表** | 同事可於 **啟動流程** 點擊卡片發起申請（管理員亦可直接在流程卡片按 **啟動流程**）。若想暫停對外開放但保留流程圖，按 **保留（Reserve）** 即可移入 **保留** 分頁 |
+| **6. 審批、簽署、撤回或歸檔** | **[收件匣與寄件匣](inbox.md)** 及 **[待簽署](signing.md)** | 內部審批人收到品牌化 HTML 電郵通知後於 **收件匣與寄件匣** 批核或退回；外部簽署人則收到免登入簽署連結。申請人亦可 **撤回（Withdraw）** 待審申請 |
+
+---
+
+## 1. 流程列表：「已發佈」與「保留」分頁
+
+在 **流程列表（Workflow list）** 檢視下，公司的所有流程分為兩個分頁：
 
 <figure class="shot">
-  <img src="assets/workflow-designer.png" alt="左邊是新增流程，右邊有四個已存的流程">
-  <figcaption>建立的地方還沒有填。已經存了四個流程。</figcaption>
+  <img src="assets/workflow-reserved.png" alt="流程設計工具的流程列表，顯示已發佈與保留分頁，每張卡片提供啟動流程、保留及刪除按鈕">
+  <figcaption>流程列表分為「已發佈」與「保留」兩個分頁；每張已發佈卡片均可直接「啟動流程」或移至「保留」。</figcaption>
 </figure>
 
-這一頁有兩張卡。**新增流程** 做一個。**流程** 是已經存了的清單。空的清單寫 **尚無流程**。
-
-## 新增流程
-
-第一個框寫 **用文字描述流程，交俾 AI 建立**。灰色的例子是一份僱傭合約要先做合規審查，然後由 jane@acme.com 簽署。那個電郵只是畫面上的例子，不是這家公司的帳戶。按 **AI 生成** 會填好名稱、鍵和步驟。它還沒有存檔。看過步驟，再按 **建立流程**。
-
-你也可以自己填。
-
-| 框 | 是甚麼 |
+| 按鈕／分頁 | 用途 |
 |---|---|
-| 顯示名稱 | 大家看到的名字，例如 Accounts payable (dept → finance) |
-| 鍵 | id，例如 `accounts_payable_v1` |
-| 步驟名稱 | 這一步的名字，例如 Finance approval |
-| 步驟類型 | 誰來做。下面有三種 |
-| 下一個選單 | 內部審批時選角色。外部簽署時填電郵 |
-| 新增步驟 | 再加一步，編號 2，然後 3 |
-| 建立流程 | 儲存。要有鍵、名稱，和至少一步寫了名稱 |
+| **已發佈 (N)** | 目前生效中、同事可於 **[啟動流程](start-workflow.md)** 看到並發起的審批流程 |
+| **保留 (N)** | 儲存中的草稿或暫時下架的流程（不會顯示於「啟動流程」，但完整保留節點畫布與版本號 `v1`、`v2`…） |
+| **+ 新增流程** | 開啟一張全新的 **開始 → 角色審批 → 結束** 畫布 |
+| **啟動流程** *(卡片按鈕)* | 直接從該卡片發起流程——若已綁定 eForm 會開啟該表單，否則彈出附加 Drive 文件的啟動對話框 |
+| **保留（Reserve）** *(卡片按鈕)* | 將已發佈流程下架並移至 **保留** 分頁；原有流程圖完整保留，隨時可打開修改後重新發佈 |
+| **刪除** | 確認後永久移除該已發佈流程或保留草稿 |
 
-鍵下面那一行寫 **步驟依序執行。內部審批在後台完成；外部簽署人會收到電郵簽署連結，無需帳號。** 第 1 步做完，第 2 步才開始。
+---
 
-| 類型 | 誰來做 |
+## 2. 視覺化流程畫布與步驟庫
+
+按右上角 **流程設計（Designer）** 進入視覺化畫布（頂部同時設有 **保留清單** 抽屜，方便隨時切換不同草稿）。
+
+<figure class="shot">
+  <img src="assets/workflow-designer.png" alt="流程設計畫布：左側為步驟庫，中央為開始、角色審批、結束節點，右側為步驟設定及電郵通知設定">
+  <figcaption>流程設計畫布：從左側步驟庫拖放節點至中央箭嘴，並在右側設定收件人類型與逾期電郵提醒。</figcaption>
+</figure>
+
+從左側 **步驟庫（Step library）** 將步驟拖到兩個節點之間的箭嘴上即可插入：
+
+| 步驟庫分類 | 可放置的動作例子 |
 |---|---|
-| 內部審批 | 帳戶上有那個角色的人，在 VisionDoc 裡批准。角色是 **compliance**、**admin** 和 **uploader**。這三個字仍然是英文 |
-| 外部簽署 | 一個電郵。對方收到簽署連結，不用 VisionDoc 帳戶 |
-| JavaScript job | 這一步上的一小段程式。這張圖裡已存的流程都沒有用這個 |
+| **流程起訖** | **開始（Start）** 與 **結束（End）** 節點 |
+| **條件分流** | 用 AI 判斷條件、比對擷取欄位數值（如金額門檻）或配對檔名作分支路由 |
+| **資料核對** | 用 AI 核對文件內容，或檢查必填欄位是否齊全 |
+| **審批與簽署** | **角色審批**、內部覆核／退回，或外部電子簽署步驟 |
+| **工作分派** | 分派負責人或設定處理期限 |
+| **文件處理** | 對應表格欄位或自動重新命名文件 |
+| **交付與通知** | 審批完成後自動歸檔至 VisionDoc 文件庫指定資料夾，或複製至共用資料夾 |
+| **資料與記錄** | 分期付款拆分或建立會計分錄草稿 |
 
-角色不是步驟名稱。**Department manager review** 下面仍然可以寫 **compliance**。名稱是標籤。角色是誰可以批。這些角色在 [人員與權限](people.md) 設在每一個人身上。
+想用自然語言起草？按頂部 **✨ 流程設計助手（Design assistant）**，輸入規則（例如：*金額超過 HKD 50,000 先由部門主管審批，再交財務部及總經理批核*），預覽生成的節點圖後即可套用至畫布。
 
-已存的流程不能在這張清單裡直接改。要改，就做一個新流程，用自己的鍵。**Delete** 拿掉它，[啟動流程（Start workflow）](start-workflow.md) 就不能再選它。
+---
 
-## 已存的流程
+## 3. 步驟設定：多類型收件人與自動電郵通知
 
-每一個已存的流程有名稱、鍵、按次序的步驟，和 **Delete**。每一步下面，第一個字是角色。這張圖裡每一步都是 **內部審批**。
+點選畫布上任何審批節點，右側 **步驟設定（Step settings）** 可精確配置：
 
-### Sequential review (compliance → admin)
+- **步驟名稱** — 顯示於收件匣的階段名稱（如 `部門主管審核`、`財務批核`）。
+- **收件人／審批人類型 與 指定對象** — 支援五種指派方式：
+  - **角色（Role）** — 如 `compliance`、`admin`、`uploader` 或於 [人員與權限](people.md) 建立的自訂角色
+  - **指定用戶（User）** — 指定公司內某一位同事的帳戶
+  - **群組（Group）** — 指派予整個部門或團隊群組（如 `Sales`、`Accounting`）
+  - **職稱（Title）** — 指派予持有特定職稱的人員（如 `Dept Head`、`Accountant`）
+  - **外部簽署電郵（External email）** — 自動寄出免登入電子簽署連結予客戶或供應商
+- **電郵通知及逾期提醒**：
+  - 勾選 **啟動步驟時發送電郵通知**，每當流程推進至該步驟，系統會自動寄出品牌化 HTML 通知電郵（信件底部附有一鍵「不要再通知我」靜音按鈕）。
+  - 設定 **逾期未處理提醒（日數，0 = 關閉）**，超過指定日數仍未批核時自動寄出跟進提醒。
 
-鍵 `dlp_sequential_review_v1`。
+---
 
-| 步 | 名稱 | 誰批 |
-|---|---|---|
-| 1 | Compliance review | compliance |
-| 2 | Admin approval | admin |
+## 4. 試行測試（Trial run）、綁定 eForm 與發佈
 
-### Accounts payable (dept → finance)
-
-鍵 `accounts_payable_v1`。這條路徑用來處理供應商發票。
-
-| 步 | 名稱 | 誰批 |
-|---|---|---|
-| 1 | Department manager review | compliance |
-| 2 | Finance approval | admin |
-
-第一步的名字是部門經理。任何有 compliance 角色的人都可以批。財務那一步是任何有 admin 角色的人。
-
-### Expense application (team lead → HR/Ops → GM)
-
-鍵 `expense_application_v1`。這條路徑用來處理費用表。
-
-| 步 | 名稱 | 誰批 |
-|---|---|---|
-| 1 | Team lead review | compliance |
-| 2 | HR / Operation Manager | compliance |
-| 3 | General Manager / Operation Manager | admin |
-
-前兩步都是 compliance 角色。步驟名稱把它們分開。最後一步是 admin 角色。
-
-### Payment request (team lead → HR/Ops → Ops/HR → Finance → GM)
-
-鍵 `payment_request_v1`。
-
-| 步 | 名稱 | 誰批 |
-|---|---|---|
-| 1 | Team lead review | compliance |
-| 2 | HR / Operation Manager | compliance |
-| 3 | Operation Manager / HR | compliance |
-| 4 | Finance approval | admin |
-| 5 | General Manager / Operation Manager | admin |
-
-前三步是 compliance 角色。最後兩步是 admin 角色。
-
-一份報價先給經理，再給客戶簽。顯示名稱 **報價批准**。鍵 `quotation_approval_v1`。第 1 步 **經理批准**，類型 **內部審批**，角色 **admin**。按 **新增步驟**。第 2 步 **客戶簽署**，類型 **外部簽署**，填客戶的電郵。按 **建立流程**。之後在 [啟動流程（Start workflow）](start-workflow.md) 可以選這個流程，附上 **Quotation** 裡的 PDF。
+1. 按頂部 **試行（Trial run）**（或右側 **試行呢一步**），輸入測試 JSON 資料即可模擬整個條件走向與審批人結果。
+2. 按 **儲存草稿** 將目前版本存入 **保留清單**。
+3. 準備上線時按 **發佈…（Publish…）**：
+   - 填寫顯示於 **[啟動流程](start-workflow.md)** 的流程名稱與說明。
+   - *(可選)* 在 **綁定電子表單（Linked eForm）** 選擇一張已發佈的 [eForm Engine (Beta)](eform-engine.md) 表單。綁定後，同事在「啟動流程」點擊此流程就會直接開啟該表單填寫並自動送審。
+   - 確認發佈後，流程即會列入 **已發佈** 並開放予團隊使用。

@@ -4,29 +4,30 @@
 
 <figure class="watch">
   <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/15-inbox-and-outbox.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/15-inbox-and-outbox.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <figcaption>觀看總覽短片（英文旁白及字幕）</figcaption>
 </figure>
 
-**Inbox & outbox（收件匣與寄件匣）** 是已經在走的工作。標題是 **Workflow inbox & outbox**。下面寫 **Incoming approvals, submitted work, and decisions in one place.** 這些字在中文畫面仍然是英文。
+**收件匣與寄件匣（Inbox & Outbox）** 集中列出所有進行中及已完成的審批工作，方便你在同一處處理待批項目或追蹤自己提交的申請。
 
 <figure class="shot">
-  <img src="assets/inbox.png" alt="收件箱選了 Waiting for you，清單是空的">
-  <figcaption>選了 Waiting for you。沒有東西要你批。</figcaption>
+  <img src="assets/inbox.png" alt="流程收件匣與寄件匣畫面">
+  <figcaption>頂部四個計數分頁：全部可見、待你處理、由你提交、你已處理。</figcaption>
 </figure>
 
-上面有四個數字。這張圖是：
+## 審批推進、撤回與終止流程
 
-| 數字 | 這張圖 |
+1. **自動電郵與側欄提示** — 每當流程推進至指派給你的角色、個人帳戶、所屬群組或職稱，左側欄 **收件匣／寄件匣** 旁會顯示待辦數字，系統同時自動寄出品牌化 HTML 通知電郵（除非該步驟關閉了電郵通知，或你已按電郵底部的一鍵靜音）。
+2. **批核與退回（待你處理 Waiting for you）** — 點開項目即可檢視附加文件、擷取欄位，或已提交的 [eForm Engine (Beta)](eform-engine.md) 表單答案與 AI 覆核標記。完成批准或退回後，**待你處理** 數字減一，**你已處理** 加一。
+3. **撤回或終止流程（由你提交 Submitted by you）**：
+   - **撤回（Withdraw）** — 如發現填錯資料或需修改附件，申請人可在流程完成前對待審項目按 **撤回**。已撤回或停止的申請會保留在已處理紀錄內並標示清楚狀態，方便日後查核。
+   - **終止（Terminate）** — 獲授權管理員／審批人可對不再適用的流程執行 **終止**，並寫入稽核狀態標記。
+   - **個人垃圾桶（Personal Trash）** — 可於個人流程垃圾桶（`/workflows/trash`）清理個人已停止或草稿項目，不影響公司正式稽核紀錄。
+
+## 搜尋、篩選與匯出
+
+| 控制項 | 功能 |
 |---|---|
-| All visible | 5 |
-| Waiting for you | 0 |
-| Submitted by you | 3 |
-| Processed by you | 1 |
-
-選中的是 **Waiting for you**。清單寫 **No approvals waiting for you.** 下面那行寫 **Approvals assigned to you will appear here when they need your attention.** **View all records** 會清掉這個篩選。
-
-圖表報告上的 **Tasks** 打開的是同一張清單。
-
-搜尋框寫 **Search records, stages, or assignees**。**Type** 一開始是 **All types**。**Status** 一開始是 **All statuses**。**Created from** 和 **Created to** 是日期。**Export CSV** 下載你正在看的清單。
-
-經理打開 **Inbox & outbox（收件匣與寄件匣）**，留在 **Waiting for you**，批准那份報價。**Waiting for you** 回到 0。**Processed by you** 加 1。營業員打開同一頁，按 **Submitted by you**，就看到自己已經送出的三份。
+| **全部可見 / 待你處理 / 由你提交 / 你已處理** | 頂部四個快速檢視範圍 |
+| **搜尋框** | 按申請名稱、階段或負責人即時篩選 |
+| **類型 / 狀態 / 建立日期範圍** | 按流程類別、狀態（進行中、已批准、已退回、已撤回、已終止）及日期篩選 |
+| **匯出 CSV（Export CSV）** | 下載目前篩選清單（電子報銷紀錄亦支援匯出排版 PDF 及 CSV） |

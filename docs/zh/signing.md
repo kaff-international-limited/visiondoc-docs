@@ -1,34 +1,38 @@
-<p class="kicker">簽署</p>
+<p class="kicker">工作區 · 待簽署與分享</p>
 
 # 待簽署
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/19-signing.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/19-signing.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/04-signing-and-shares-poster.png" src="../assets/tutorials-2026-12/04-signing-and-shares.mp4"></video>
+  <figcaption>觀看實機操作短片（含滑鼠移動示範）：切換待簽署「全部／進行中／已取消」分頁，以及管理分享連結與交件連結</figcaption>
 </figure>
 
-**待簽署** 是工作區的第一項。它列出還沒簽完的請求。
+**待簽署（Signing）** 位於左側選單 **工作區 → Signing & Share → 待簽署**，集中追蹤全公司的電子簽署邀請，無需逐份打開文件即可一鍵催簽、重寄連結或取消請求。
 
 <figure class="shot">
-  <img src="assets/signing.png" alt="待簽署頁，目前沒有待簽署的請求">
-  <figcaption>沒有東西在等簽名。</figcaption>
+  <img src="assets/signing.png" alt="待簽署頁面，顯示 All、Active 與 Cancelled 篩選分頁及狀態欄">
+  <figcaption>待簽署頁面右上角提供「全部（All）」、「進行中（Active）」及「已取消（Cancelled）」篩選分頁。</figcaption>
 </figure>
 
-標題下面寫 **誰尚未簽署 — 不用打開文件即可催簽或重發連結。被要求簽署的人可以取消。**
+## 完整電子簽署追蹤流程
 
-表的名稱是 **待簽署請求**。
+1. **發送電子簽署邀請**：
+   - 在 **文件庫** 打開任何文件並按右上角 **請求電子簽署（Request e-Sign）**（亦可由 [流程設計器 (Beta)](workflow-designer.md) 的外部簽署步驟，或勾選了「上傳後請求簽署」的 [交件連結](drive-dropoff.md) 自動發起）。
+   - 輸入一位或多位簽署人的姓名及電郵。寄出後，系統會發送簡潔清晰的品牌化簽署邀請電郵，並在畫面彈出成功提示列明收件人電郵地址（`Signing links e-mailed (...)`）。
+2. **按狀態分頁篩選**：
+   - 點擊右上角 **全部（All）**、**進行中（Active）** 或 **已取消（Cancelled）** 分頁，快速區分仍在等待簽署的項目與已取消／拒簽的歷史紀錄。
+3. **催簽、重寄或取消**：
+   - 在任何 **進行中（Active）** 列的操作欄可直接發送提醒電郵（Remind）、重寄簽署連結（Resend）或取消請求（Cancel）。取消後的項目會自動歸入 **已取消（Cancelled）** 分頁。
 
-| 直欄 | 顯示甚麼 |
+## 表格欄位說明
+
+| 欄位 | 顯示內容 |
 |---|---|
-| 標題 | 那份文件 |
-| 尚未簽署 | 誰還沒簽 |
-| 送出 | 請求是幾時送出的 |
-| 上次提醒 | 上次催簽是幾時 |
-| 到期 | 請求幾時結束 |
-| 操作 | 催簽、重發，或取消 |
+| **標題（Title）** | 文件或簽署請求名稱 |
+| **狀態（Status）** | 目前狀態（`Active` 進行中、`Cancelled` 已取消 或 `Declined` 已拒簽） |
+| **未簽署（Not signed）** | 尚未完成簽署的收件人電郵 |
+| **寄出時間 與 上次提醒** | 首次寄出邀請及最近一次催簽的日期時間 |
+| **到期日（Expiry）** | 簽署連結失效期限 |
+| **操作（Actions）** | **提醒（Remind）**、**重寄（Resend）** 或 **取消（Cancel）** |
 
-清單是空的時候寫 **目前沒有待簽署的請求。** 你只看到自己公司的請求。
-
-星期一請了客戶簽報價。到星期三，**尚未簽署** 仍有他的名字。打開 **待簽署**，找到那一行，在 **操作** 發提醒。不用打開檔案。他簽了，那一行就離開這張表。如果 **到期** 的日子已過，要重新發請求，不要再催一次。
-
-交件連結也可以在對方上傳之後要求簽名。那個選項是 **上傳後要求電子簽署**。檔案會留在這一頁，直到名單上的人都簽了。
+如需集中查看或撤銷對外分享連結及訪客交件連結，請開啟下方的 **[分享管理](share-management.md)**。

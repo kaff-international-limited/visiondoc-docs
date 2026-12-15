@@ -9,22 +9,19 @@
 
 <figure class="shot">
   <img src="assets/drive.png" alt="Drive home, with Drop-off link in the top row">
-  <figcaption>Drop-off link is in the top row.</figcaption>
+  <figcaption>Drop-off link sits in the top row of Drive.</figcaption>
 </figure>
 
-**Drop-off link** makes a link for the folder you have open. Someone outside the company can upload into that folder. They do not need a VisionDoc account. You see this button if you can add files.
+**Drop-off link** creates a secure upload URL for the folder you currently have open. Customers, suppliers, or external partners can upload files directly into that folder without needing a VisionDoc account. (Guest drop-off links remain isolated from console login cookies, so they work reliably even if the visitor's browser has an old session.)
 
-The box title is **Drop-off link**, then the folder name. The line under it says guests can upload into this folder without signing in.
-
-| Button | What it does |
+| Option / Button | What it does |
 |---|---|
-| Require email one-time passcode | Emails a code. The guest types it before the link will take a file |
-| Expires in hours | How long the link lasts |
-| Then request e-sign | After the upload, ask them to sign. You can leave the title blank |
-| Create link | Makes the link |
-| Copy URL | Copies the address so you can send it |
-| Revoke | Turns that link off. Files already uploaded stay in Drive |
+| **Require email one-time passcode** | Sends a one-time verification code to the guest's email before allowing uploads |
+| **Expires in hours** | Sets how long the link remains open |
+| **Then request e-sign** | Automatically prompts the guest to e-sign the uploaded document right after upload (tracked in [Signing](signing.md)) |
+| **Create link & Copy URL** | Generates the drop-off URL and copies it to your clipboard |
+| **Revoke** | Immediately disables further uploads while keeping already-uploaded files in Drive |
 
-If this folder has no links yet, the box says **No drop-off links for this folder yet**.
+## Central tracking in Share Management
 
-Open **Quotation**. Click **Drop-off link**. Set the hours. Click **Create link**, then **Copy URL**. Send that address to the customer. They upload the quotation. They do not need an account.
+Every drop-off link across all folders — along with who created it, how many files were uploaded, and **Active / Revoked** filter tabs — can be audited and revoked centrally under **Workspace → Signing & Share → [Share management](share-management.md)**.
