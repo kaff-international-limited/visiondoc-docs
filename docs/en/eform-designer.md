@@ -13,43 +13,31 @@
   <figcaption>Watch the quick share-link E-form designer overview. For the multi-page visual studio, see <a href="eform-engine.html">eForm Engine (Beta)</a>.</figcaption>
 </figure>
 
-**E-form designer** builds a simple questionnaire or intake form and shares it with people outside or inside your company. You do not write code. The page title is **Form designer**, and the subtitle reads **Build no-code forms with a live preview**.
+**E-form designer** builds a simple questionnaire or intake form and shares it with people outside or inside your company. You do not write code. The page title is **Form Designer**, and the subtitle reads **Build no-code forms with a live preview**.
 
 <figure class="shot">
-  <img src="assets/eform-designer.png" alt="Form designer with the AI builder, an empty new form, and two saved forms">
-  <figcaption>The quick builder is empty. Two saved forms are listed below.</figcaption>
+  <img src="assets/eform-designer.png" alt="Form Designer inside the VisionDoc console showing AI form builder, New form, Live preview, and saved Forms with Search and Collapse form">
+  <figcaption>Form Designer with AI form builder, New form, Live preview, and saved Forms below.</figcaption>
 </figure>
 
 ## End-to-end flow
 
 1. **Generate or add questions** — Describe your form in one sentence in **AI form builder** and click **Generate with AI**, or add questions manually in **New form**.
 2. **Check Live preview & save** — Verify labels, field types, and `required` checkboxes in **Live preview**, then click **Create form**.
-3. **Share via link or AI-drafted email** — In the **Forms** list, click **Create share link** to copy a public URL or send an email invitation (**Draft with AI** writes the invite message for you). Guests do not need a VisionDoc account.
+3. **Share via link or AI-drafted email** — Filter saved forms via **Search by name, key or description**, then click **Create share link** to copy a public URL or send an email invitation (**Draft with AI** writes the invite message for you). Guests do not need a VisionDoc account.
 4. **Export responses** — Click **View responses** to inspect who answered and when, or click **Download CSV / Excel**.
 
-## AI form builder
-
-Describe the form you want in one sentence — for example, **Customer satisfaction survey with name, email, rating (1–5) and comments** — and click **Generate with AI**. AI populates **New form** without saving yet so you can adjust questions before clicking **Create form**.
-
-## New form
+## New form controls
 
 | Box | What it is |
 |---|---|
-| Key | Unique identifier of the form, such as `contract_review_v1` |
-| Form name | Display title respondents see, such as `AP payment voucher` |
-| Description | Optional helper text under the title |
-| Field label | The question prompt, such as `Invoice no.` |
-| Type | Answer format: `text`, `textarea`, `number`, `date`, `select` (comma-separated options such as `HKD, USD, EUR`), `checkbox`, or `image` |
-| required | Prevents submitting when left blank |
-| ↑ ↓ / ✕ / Add field | Reorder, remove, or append questions |
-| Create form | Saves the form (requires a key, a name, and at least one question) |
+| **Key** | Unique identifier of the form, such as `contract_review_v1` |
+| **Form name** | Display title respondents see, such as `AP payment voucher` |
+| **Description** | Optional helper text under the title |
+| **Field label & Type** | Question prompt and answer format: `text`, `textarea`, `number`, `date`, `select` (comma-separated options such as `HKD, USD, EUR`), `checkbox`, or `image` |
+| **required / ↑ ↓ / Add field** | Mark required questions, reorder rows, or append more questions |
+| **Create form** | Saves the form (requires a key, a name, and at least one question) |
 
 ## Saved forms & responses
 
-Each saved form row in **Forms** offers three actions:
-
-| Button | What it does |
-|---|---|
-| **✕** | Deletes the form (asks for a second confirmation if responses already exist) |
-| **Create share link** | Generates a public form URL and opens **Email invite** with **Recipient emails**, **Subject**, message body, **Draft with AI**, and **Send invite** |
-| **View responses** | Lists every submission with respondent and timestamp, plus **Download CSV / Excel** |
+Use **Search by name, key or description** to locate a form quickly, or click **Collapse form** to fold long field lists. Each saved form offers **Create share link** (with **Draft with AI** email invitations), **View responses** (with **Download CSV / Excel**), and **✕** (delete form).

@@ -7,27 +7,27 @@
   <figcaption>Watch the video</figcaption>
 </figure>
 
-**Inbox & outbox** tracks every approval workflow in progress or completed. The subtitle reads **Incoming approvals, submitted work, and decisions in one place.**
+**Inbox & Outbox** tracks every approval workflow in progress or completed. The subtitle reads **Incoming approvals, submitted work, and decisions in one place.**
 
 <figure class="shot">
-  <img src="assets/inbox.png" alt="Workflow inbox with Waiting for you selected">
-  <figcaption>Filter across All visible, Waiting for you, Submitted by you, and Processed by you.</figcaption>
+  <img src="assets/inbox.png" alt="Inbox & Outbox showing scope counters, User vs Admin view toggle, field search, Export CSV and Export Excel, and workflow cards with Terminate action">
+  <figcaption>Inbox &amp; Outbox with All visible, Waiting for you, Submitted by you, and Processed by you counters, plus Export CSV and Export Excel.</figcaption>
 </figure>
 
-## How approvals move through Inbox & outbox
+## How approvals move through Inbox & Outbox
 
-1. **Automatic notification** — When a workflow reaches a stage assigned to your role, user account, group, or job title, the badge count next to **Inbox & Outbox** increases and VisionDoc emails a branded notification link (unless email notifications were turned off on that step or muted by you).
-2. **Review & decide (`Waiting for you`)** — Open the item to inspect the attached document, extracted fields, or submitted [eForm Engine (Beta)](eform-engine.md) answers and AI review flags. Approve, return/reject with comments, or complete your assigned reviewer decision. Once acted on, **Waiting for you** drops by one and **Processed by you** goes up by one.
-3. **Track or stop (`Submitted by you`)**:
-   - **Withdraw** — If you submitted a request by mistake or need to revise it before final completion, use **Withdraw** on your pending submission. Withdrawn and stopped items remain preserved in processed history with clear status flags for auditability.
-   - **Terminate** — Authorized administrators/approvers can **Terminate** a stuck or superseded workflow instance with an audited status flag.
-   - **Personal Trash** — Clean up personal stopped/draft items via personal workflow trash (`/workflows/trash`) without erasing company audit records.
+1. **Automatic notification** — When a workflow reaches a stage assigned to your role, user account, group, or job title, the badge next to **Inbox & Outbox** updates and VisionDoc emails a branded notification link.
+2. **Choose personal vs company-wide scope** *(Admins)* — Workspace administrators can toggle between **User — my workflows** (items involving you) and **Admin — all company workflows** (oversight across the entire company).
+3. **Review & decide (`Waiting for you`)** — Open any pending item to inspect its attached document, extracted fields, or submitted [eForm Engine (Beta)](eform-engine.md) answers and AI review flags, then **Approve** or **Return / Reject** with comments.
+4. **Withdraw or Terminate**:
+   - **Withdraw** — Submitters can withdraw their own pending request (`Requester withdrew`).
+   - **Terminate** — Administrators can click **Terminate** right on a pending workflow card (`Terminated by admin`) when a request is superseded or stuck. Stopped items remain preserved in processed history for auditability, while personal clutter can be tidied in `/workflows/trash`.
 
-## Filtering & export
+## Search, filters & spreadsheet export
 
 | Control | What it does |
 |---|---|
-| **All visible / Waiting for you / Submitted by you / Processed by you** | Quick scope counters across the top |
-| **Search records, stages, or assignees** | Instant keyword filter |
-| **Type / Status / Created from – to** | Filter by workflow type, status (including active, approved, rejected, withdrawn, or terminated), and creation date range |
-| **Export CSV** | Downloads the currently filtered workflow list (expense records also support formatted PDF/CSV export) |
+| **All visible / Waiting for you / Submitted by you / Processed by you** | One-click summary counters across the top |
+| **Field search (`Last Submitted by` / `Assigned to` / record)** | Pick which field to search and type keywords in **Search selected field** |
+| **Type / Status / Created from – to** | Filter by workflow definition, status (`Draft`, `Pending`, `Approved`, `Rejected`, `Returned`, `Completed`, `Cancelled`, `Requester withdrew`, `Terminated by admin`), and dates |
+| **Export CSV & Export Excel** | Download the filtered workflow records as `.csv` or `.xlsx` |

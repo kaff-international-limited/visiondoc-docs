@@ -4,24 +4,22 @@
 
 <figure class="watch">
   <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/16-application-folder.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/16-application-folder.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <figcaption>觀看短片（英文旁白及字幕）</figcaption>
 </figure>
 
-**Application folder（申請資料夾）** 是大家交過的申請，以及每一份的決定。這個名稱在中文畫面仍然是英文。標題下面寫 **Your submitted applications and completed decisions, across workflows.**
+**申請資料夾（Application folder，`/application-folder`）** 以歸檔列表方式匯總跨流程已提交的申請與最終審批結果。
+
+> **提示：** 日常追蹤待批工作、自己提交的申請及匯出全公司流程試算表，現已統一整合於左側選單 **工作流程 → [收件匣與寄件匣](inbox.md)**；當你需要精簡歸檔檢視時，仍可直接開啟 `/application-folder`。
 
 <figure class="shot">
-  <img src="assets/applications.png" alt="Application folder 的篩選列">
-  <figcaption>上面是篩選。記錄本身沒有放進這張圖。</figcaption>
+  <img src="assets/applications.png" alt="申請資料夾畫面，顯示流程、狀態、關鍵字與日期篩選、匯出 CSV 及申請記錄列表">
+  <figcaption>按流程、狀態、關鍵字及日期範圍篩選申請記錄，並支援匯出 CSV。</figcaption>
 </figure>
 
-| 控制 | 做甚麼 |
+| 控制項 | 功能說明 |
 |---|---|
-| Workflow | **All workflows**，或選一條流程 |
-| Status | **All statuses**，或選一個狀態 |
-| Search | **Record, claimant or purpose** |
-| From / To | 開始日期和結束日期 |
-| Export CSV | 下載對得上的列 |
-
-這張圖寫 **3 records**。那些列沒有放進說明裡。
-
-你想看上星期還未完成的報價。把 **Status** 離開 **All statuses**。打用途裡的一個字。把 **From** 和 **To** 設成那個星期。**Export CSV** 把那些列存下來。**3 records** 是這家公司的數目，不是上限。
+| **流程（Workflow）** | 檢視 **所有流程** 或單一指定流程 |
+| **狀態（Status）** | 篩選待處理、已批准、已拒絕、已退回、已完成、申請人已撤回或管理員已終止 |
+| **搜尋（Search）** | 按記錄標題、申請人或用途關鍵字搜尋 |
+| **開始／結束日期（From / To）** | 限定提交日期範圍 |
+| **匯出 CSV（Export CSV）** | 將符合條件的申請列匯出為 CSV 檔案 |

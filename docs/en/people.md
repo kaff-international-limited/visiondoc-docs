@@ -7,19 +7,36 @@
   <figcaption>Watch the video</figcaption>
 </figure>
 
-**People & access** controls who can sign in, their roles, their department **Groups**, their job **Titles**, and optional upload quotas.
+**People & Access** controls who can sign in, their roles, their department **Groups**, their job **Titles**, batch user import/export, and per-user upload quotas.
 
 <figure class="shot">
-  <img src="assets/people.png" alt="People and access showing Groups and Titles">
-  <figcaption>Manage people, department groups, and job titles in one place.</figcaption>
+  <img src="assets/people.png" alt="People & Access page showing People and Custom Roles tabs, Groups and Titles cards, Import/Export users, and per-user Role, Title, Group, Info, Quota Config, Reset password, and Delete controls">
+  <figcaption>Manage people, department groups, job titles, batch spreadsheet imports, and per-user upload quotas.</figcaption>
 </figure>
 
-## People, Groups, and Titles — and how workflows & triggers use them
+## Top controls & batch import
 
-Setting up **Groups** and **Titles** in **People & access** powers multi-recipient routing across VisionDoc:
+- **People / Custom Roles** — Switch between managing user accounts and defining custom permission roles.
+- **Add department & Add person** — Create a new department group or add an individual user account at the top right.
+- **Show removed users** — Tick to reveal deactivated accounts so you can audit or **Restore** them.
+- **Download template / Import users / Export users** — Download the standard spreadsheet template, batch-import multiple user accounts from Excel/CSV, or export the current directory.
 
-- **Groups** *(departments or teams, such as `Sales`, `Accounting`, `IT`)* — Create groups here and tick them on each person. You can then assign approval steps in **[Workflow designer (Beta)](workflow-designer.md)** or email reminders in **[Rules & triggers](rules.md)** to an entire group.
-- **Titles** *(job functions, such as `Dept Head`, `Finance Manager`, `Accountant`)* — Create titles here and tick them on the people who hold them. Workflows and triggering rules can route directly by title so you only update **People & access** when staff change roles.
-- **Spreadsheet import, email editing & upload quotas** — Administrators can add users individually, batch-import accounts from an Excel/CSV spreadsheet, update a user's email address, and configure upload quotas.
+## Groups and Titles — powering workflows & triggers
 
-To promote or replace a workspace administrator, see [Change the admin](change-admin.md). For effective permission rules (`Union` / `Intersect`), custom roles, and folder ACLs, see [Permissions: who can do what](permissions.md) and [PII and role masking](pii.md).
+- **Groups** *(departments such as `Finance`, `Operations`, `Sales`)* — Add departments in the **GROUPS** card, then assign each person via the **Group** dropdown on their row.
+- **Titles** *(job functions such as `Dept Head`, `Accountant`)* — Add job titles in the **TITLES** card, then assign them via the **Title** dropdown on each person's row.
+- Both **Groups** and **Titles** can be selected directly as recipients in **[Workflow designer (Beta)](workflow-designer.md)** and **[Rules & triggers](rules.md)**.
+
+## Per-user actions
+
+| Control | What it does |
+|---|---|
+| **Role + Save** | Assign `Admin`, `Compliance`, `Uploader`, or a custom role, then click **Save** |
+| **Title & Group** | Assign the person's job title and department group |
+| **Named** | Controls whether the account occupies a sign-in **Named user** seat |
+| **ⓘ Info** | Inspect effective permissions and update user details / email address |
+| **Quota Config** | Set or adjust the user's upload storage quota |
+| **Reset password** | Generates a one-time replacement password (absent on your own row — use [Security](security.md) to change your own password) |
+| **Delete / Restore** | Deactivates sign-in while preserving audit history (tick **Show removed users** to **Restore**) |
+
+To promote or hand over the **Admin** role safely, see [Change the admin](change-admin.md). For detailed permission mappings, see [Permissions: who can do what](permissions.md) and [PII and role masking](pii.md).

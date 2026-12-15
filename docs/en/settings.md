@@ -7,37 +7,38 @@
   <figcaption>Watch the video</figcaption>
 </figure>
 
-**Settings** is where administrators configure workspace defaults, notifications, records numbering, extraction schemas, security policies, and retention.
+**Settings** is where administrators configure workspace defaults, records numbering, data protection, retention, extraction schemas, billing/usage, and ingestion APIs.
 
 <figure class="shot">
-  <img src="assets/settings.png" alt="Settings page with General, Notifications, Records, and protection cards">
-  <figcaption>Workspace settings overview.</figcaption>
+  <img src="assets/settings.png" alt="Settings page showing Workspace, Protection, and This Workspace configuration cards">
+  <figcaption>Workspace, Protection, and This Workspace settings cards.</figcaption>
 </figure>
 
-| Section | What it controls |
-|---|---|
-| **General** | Company display name, default language, and workspace defaults |
-| **Notifications** | Alert recipients and branded email delivery preferences |
-| **Records** | Running record numbers on files, barcode/QR/Data Matrix labels, and physical shelf locations |
-| **PII & Role Masking** | Sensitive data detection and per-role redaction rules — see [PII and role masking](pii.md) |
-| **Watermark** | Visible and forensic tracing watermarks on exported files — see [Watermark tutorial and samples](watermark.md) |
-| **Retention & Legal Hold** | Retention policies, AI keep-period suggestions, legal holds, and disposal sweeps — see [Retention](retention.md) |
-| **Extraction schemas** | Document types and structured fields read by OCR (powering [Drive custom columns & Accuracy % badges](drive-view.md), [eForm Engine (Beta)](eform-engine.md), and [Rules & triggers](rules.md)) |
-| **Ingest API** | API keys and endpoints for automated document ingestion (`/settings/ingest-api`) |
-| **AI Model & Usage** | Model settings and workspace storage/AI metering (for per-feature token charts, see [AI token usage](ai-usage.md)) |
+| Group | Card | What it controls |
+|---|---|---|
+| **Workspace** | **General** | Company display name, default language, sensitivity options, and workspace defaults |
+| **Workspace** | **Records** | Running record numbers on files, barcode/QR/Data Matrix stickers, and physical shelf locations |
+| **Protection** | **PII** | Sensitive personal data categories detected and who may view them — see [PII and role masking](pii.md) |
+| **Protection** | **Watermark** | Visible and forensic tracing watermarks on exported files — see [Watermark tutorial and samples](watermark.md) |
+| **Protection** | **Role Masking** | Per-role field and pattern redaction rules — see [PII and role masking](pii.md) |
+| **Protection** | **Retention & Legal Hold** | Retention policies, AI keep-period suggestions, legal holds, and disposal sweeps — see [Retention](retention.md) |
+| **This Workspace** | **Extraction schemas** | Document types and structured fields read by OCR (powering [Drive custom columns & Accuracy % badges](drive-view.md), [eForm Engine (Beta)](eform-engine.md), and [Rules & triggers](rules.md)) |
+| **This Workspace** | **Usage & Billing** | Storage/OCR allowances, plan & seats (for per-feature AI token pie charts, see [AI token usage](ai-usage.md)) |
+| **This Workspace** | **Custom Roles** | Custom permission combinations beyond built-in Admin, Compliance, and Uploader — see [Permissions](permissions.md) |
+| **This Workspace** | **Ingest API & API (Swagger)** | JWT credentials to upload files programmatically into target folders (`/settings/ingest-api`) and interactive Swagger API documentation |
 
 ## Branded notification emails & one-click email mute
 
-VisionDoc sends branded HTML emails for workflow stage assignments, overdue workflow reminders, e-signature requests, and [Triggering Rules](rules.md).
+VisionDoc sends branded HTML emails for workflow stage assignments, overdue workflow reminders, e-signature invitations, and [Triggering Rules](rules.md).
 
 Every non-security notification email includes a signed one-click button in the footer: **「不要再通知我 · Mute notifications」**.
 
-- Clicking **Mute notifications** in an email client immediately mutes future workflow and reminder emails for that email address **without requiring a login**.
-- The confirmation page provides an immediate one-click **Re-enable notifications (恢復通知)** button so recipients can unmute themselves at any time.
-- **Security, sign-in, password reset, and one-time passcode (OTP) emails are never muted**, ensuring account security and guest verification always work.
+- Clicking **Mute notifications** in an email client immediately mutes future workflow and reminder emails for that email address **with zero login required**.
+- The confirmation page provides a one-click **Re-enable notifications (恢復通知)** button so recipients can unmute themselves at any time.
+- **Security, sign-in, password reset, and one-time passcode (OTP) emails are never muted.**
 
 ## Changing and verifying a setting
 
 1. Confirm you are in the intended company workspace and hold **Edit settings** (`settings:edit`).
-2. Update the section and click its **Save** button, checking for the confirmation toast.
-3. Test with a non-admin account when verifying access restrictions or masking (Admin accounts bypass file ACLs and role masking by design). Review recorded policy changes in **[Audit](audit.md)**.
+2. Update the card and click **Save**, verifying the confirmation toast.
+3. Test access or masking policies with a non-admin account (Admin accounts bypass file ACLs and role masking by design), and verify policy events in **[Audit](audit.md)**.

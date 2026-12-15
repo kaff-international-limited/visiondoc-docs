@@ -7,34 +7,40 @@
   <figcaption>Watch the Drive overview video</figcaption>
 </figure>
 
-**Drive** (`Folder` in the left menu) is where your company stores, organizes, previews, and edits documents. You start in **Home**, with built-in folders for **Invoice**, **Quotation**, **Sales Order**, and **Rubbish Bin**.
+**Drive** (**Folder** in the left menu) is where your company stores, organizes, previews, and edits documents. You land in **Home**, with built-in folders for **Invoice**, **Quotation**, **Sales Order**, and **Rubbish Bin**.
 
 <figure class="shot">
-  <img src="assets/drive.png" alt="Drive home with the top buttons and a selected PDF">
-  <figcaption>Drive Home with folder navigation on the left and toolbar actions across the top.</figcaption>
+  <img src="assets/drive.png" alt="Drive Home in List View showing the left folder tree, top toolbar with Modify Column, and the file selection action bar">
+  <figcaption>Drive Home in List View with one document selected, showing both the top folder toolbar and the selection action bar.</figcaption>
 </figure>
 
 ## Top toolbar
 
 | Control | What it does |
 |---|---|
-| **Magnifying glass** | [Filter](drive-filter.md) the current folder |
-| **List View / Grid View & Modify Column** | Switch layout and add extracted schema fields as table columns — see [List, grid, and custom columns](drive-view.md) |
-| **Type** | Sort files — see [Type](drive-sort.md) |
-| **Paste** | Paste copied or cut items — see [Paste](drive-paste.md) |
+| **Magnifying glass** | [Filter](drive-filter.md) the open folder by filename |
+| **Default folder view / List View / Grid View** | Switch between table and card view, or save your default — see [List, grid, and custom columns](drive-view.md) |
+| **Modify Column** | Add extracted schema fields (plus `Version`, `Created By`, etc.) directly as columns — see [List, grid, and custom columns](drive-view.md) |
+| **Type** | Sort items by file type — see [Type](drive-sort.md) |
+| **Paste** | Paste copied or cut items into the current folder — see [Paste](drive-paste.md) |
 | **Add folder** | Create subfolders inside `Invoice`, `Quotation`, or `Sales Order` |
-| **Reports** | View folder summary charts — see [Reports](drive-reports.md) |
-| **Drop-off link** | Let external guests upload into this folder without signing in — see [Drop-off link](drive-dropoff.md) and [Share management](share-management.md) |
-| **Upload folder / Upload files** | Bring in folders or documents — see [Upload folder](drive-upload-folder.md) and [Upload files](drive-upload.md) |
+| **Reports** | Build and export folder field reports — see [Reports](drive-reports.md) |
+| **Drop-off link** | Create a guest upload link for this folder — see [Drop-off link](drive-dropoff.md) and [Share management](share-management.md) |
+| **Upload folder / Upload files** | Upload whole folders or individual documents — see [Upload folder](drive-upload-folder.md) and [Upload files](drive-upload.md) |
 
-## File, folder, and right-click actions
+## Selection bar & right-click actions
 
-Select one or more items (or **right-click** a folder or file) to act on them:
+Tick a file's checkbox (or **right-click** any folder or file) to access document actions:
 
-- **View details & Extraction Accuracy %** — Double-click a file to open its preview drawer (with searchable PDF text, zoom/rotate, **Request e-Sign**, **Convert to Office**, **Permissions**, and **Keep period**), then click **View details** to inspect extracted fields with **[Extraction Accuracy % badges](drive-view.md)**, **Versions**, **Workflow**, **Audit**, and **Share**.
-- **Edit online** — Edit supported Word, Excel, and PowerPoint files directly in a browser tab with version tracking — see **[Online Office editing](drive-online-editing.md)**.
-- **Trigger** *(Admin)* — Right-click any folder or file and choose **Trigger** to create a scheduled **[Triggering Rule](rules.md)** (such as arrival alerts or expiry reminders with AI-drafted branded emails).
-- **Keep period** *(Admin)* — Set or accept AI-suggested retention rules on that file or folder — see **[Retention](retention.md)**.
-- **Copy / Move to… / Rename / Rename with AI** — Organize files across folders (selecting two or more processed files offers **Rename with AI**).
-- **Download / Export (CSV & Excel)** — Download files (applying any workspace [Watermark](watermark.md) and [PII / role masking](pii.md) policies) or export extracted structured fields.
-- **Ask about these** — Send selected processed files directly into the **Ask** AI assistant.
+| Action | What it does |
+|---|---|
+| **View details & Extraction Accuracy %** | Double-click a file and click **View details** to inspect extracted fields with color-coded **[Extraction Accuracy % badges](drive-view.md)**, **Versions**, **Workflow**, **Audit**, and **Share** |
+| **Edit online** | Collaboratively edit `.docx`, `.xlsx`, and `.pptx` files in a browser tab — see **[Online Office editing](drive-online-editing.md)** |
+| **Convert to PDF / Convert to Office** | Convert an Office file to PDF (or convert a PDF into an editable Office file) right inside the folder |
+| **Trigger** *(Admin, right-click)* | Create a folder- or file-scoped **[Triggering Rule](rules.md)** with AI-drafted branded email reminders |
+| **Keep period** *(Admin, right-click)* | Configure retention or accept AI keep-period suggestions — see **[Retention](retention.md)** |
+| **Copy / Move to… / Paste** | Copy or relocate files across folders |
+| **Delete** | Moves deleted files into **Rubbish Bin** after confirmation (system folders `Home`, `Invoice`, `Quotation`, and `Sales Order` cannot be deleted) |
+| **Rename / Rename with AI** | Rename one item, or select two or more processed files to batch-suggest names via **Rename with AI** |
+| **Download / Export ▾** | Download the file (subject to [Watermark](watermark.md) and [PII masking](pii.md)) or export extracted fields to **CSV** / **Excel** |
+| **Permissions / Re-read folder / Ask about these** | Edit folder/file ACLs, re-run OCR/extraction on a folder, or send selected files to **Ask** |

@@ -2,43 +2,29 @@
 
 # 更換管理員
 
-**更換管理員** 是把一個人設成 **Admin**，或者拿走 **Admin**。在 **People & access** 做。密碼保持不變。
+**更換管理員** 是在 **人員與權限（People & Access）** 將某位同事的角色設為 **Admin（管理員）**，或將管理員權限交接給另一位同事。更改角色不會變動原有密碼。
 
-用一個 **Admin** 帳戶登入 [app.visiondoc.ai](https://app.visiondoc.ai)。打開 **People & access**。
+1. 以 **Admin** 帳戶登入 **[https://app.visiondoc.ai](https://app.visiondoc.ai)**，開啟左側 **工作區 → 人員與權限**。
+2. 找到該同事的一列（若尚未建立帳戶，請先按右上角 **新增人員 Add person**）。
+3. 在該列的 **角色（Role）** 下拉選單選擇 **Admin**（內建角色包括 **Admin**、**Compliance** 與 **Uploader**，下方亦會列出公司已建立的自訂角色）。
+4. 按旁邊的 **儲存（Save）** 按鈕（當所選角色與原本不同時，**Save** 便會啟用）。
 
-找到那個人。在 **Role** 打開選單。**Built-in roles** 是 **Admin**、**Compliance**、**Uploader**。這家公司如果有 **Custom roles**，會列在下面。
-
-選 **Admin**。在同一列按 **Save**。角色沒有改之前，**Save** 是停用的。
-
-VisionDoc 會把那個人登出。他再登入，新角色才生效。畫面寫 **Role saved. The user must sign in again for their new access.**
+儲存後系統會自動登出該名同事；對方重新登入後即享有新的管理員權限。
 
 <figure class="shot">
-  <img src="assets/change-admin.png" alt="人員與權限，人名是例子，Role 選單在 Save 旁邊">
-  <figcaption>每一列都有 Role 和 Save。圖裡的人名是例子。</figcaption>
+  <img src="assets/change-admin.png" alt="人員與權限清單，顯示每列的角色下拉選單、Save 按鈕、Named 狀態、Info、配額設定、重設密碼及刪除按鈕">
+  <figcaption>在目標同事一列的 Role 選單揀選 Admin，再按旁邊的 Save。</figcaption>
 </figure>
 
-## 把公司交給新的管理員
+## 交接公司管理員注意事項
 
-先把新的人設成 **Admin**，按 **Save**，才改自己的角色。
+**請務必先將新管理員設為 `Admin` 並按 `Save` 儲存成功後，才更改你自己那一列的角色。**
 
-你在自己那一列儲存新角色時，VisionDoc 會送你回登入頁。
+- 當你把自己的角色由 `Admin` 改為其他角色並按 **Save**，系統會即時將你登出並返回登入頁。
+- 系統不會自動保留後備管理員——如果最後一位 **Admin** 把自己改成 **Uploader**，工作區內將無人能再修改角色權限。
 
-## 要注意的情況
+## 常見區分
 
-只有 **Admin** 可以改角色。可以打開 Settings、而自己不是 **Admin** 的人，不能儲存角色。
-
-**Save** 只改那一個人。
-
-改自己之前，先留下另一個 **Admin**。這一頁不會自動留一個後備 **Admin**。最後一個 **Admin** 變成 **Uploader** 之後，就沒有人可以再改角色。
-
-密碼保持不變。**Reset password** 是另一個按鈕，不會出現在你自己那一列。新密碼只顯示一次。直接交給那個人。他要先改成自己的密碼，才可以用主程式。
-
-**Named** 和 **Admin** 是兩件事。只有 **Named** 用戶可以登入。**Non-Named** 不用 **Named** 席位。你不能關掉自己的 **Named**。
-
-**Starter** 可以有 2 個 **Named** 用戶。**Advance** 可以有 5 個。已經超過的帳戶仍然留低。改角色不會多用一個席位。套裝已滿時，再加一個 **Named** 用戶會被拒絕。訊息寫 **This package allows 2 Named users. Create a Non-Named account or free a Named seat first.** Advance 那個數字是 5。沒有 **Named** 人數上限的公司，不會見到這句拒絕。
-
-自訂角色不是內建的 **Admin**。兩個選一個。自訂角色仍然有一個底：**Admin**、**Compliance** 或 **Uploader**。
-
-**Remove** 是另一個按鈕。它會停止那個人登入，稽核記錄仍然留低。你只想改誰是 **Admin**，用 **Role** 和 **Save**。
-
-人還不在名單裡，按 **Add person**。在 **Create user** 把角色設成 **Admin**。他要登入的話，**User type** 選 **Named**。密碼至少 12 個字。直接交給他。
+- **角色（Role）vs 具名席位（Named）** — 更改角色不會額外消耗席位。只有勾選為 **Named** 的帳戶才可登入（例如 **Starter** 方案含 2 個具名席位、**Advance** 含 5 個具名席位）；你不能取消自己帳戶的 **Named** 勾選。
+- **更改角色 vs 刪除（Delete）** — 按列尾的 **Delete** 會停用該帳戶登入（稽核記錄仍會保留，勾選 **Show removed users** 可按 **Restore** 還原）。若只想調整管理權限而保留對方登入，請只修改 **Role** 並按 **Save**。
+- **密碼保持不變** — 轉換角色不會重設密碼；僅在同事無法登入時才需使用 **Reset password**（或請對方在 [登入](sign-in.md) 頁面按 **忘記密碼** 自行重設）。

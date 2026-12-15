@@ -7,15 +7,29 @@
   <figcaption>Watch the video</figcaption>
 </figure>
 
-**Audit** is the history of what people did. The line under the title says **Every read, move, correction and download, with who did it**.
+**Audit** records an immutable trail of workspace activity. The subtitle reads **Every read, move, correction and download, with who did it**.
 
 <figure class="shot">
-  <img src="assets/audit.png" alt="Audit log cropped to four events with no document names">
-  <figcaption>Four events. File names are not in this picture.</figcaption>
+  <img src="assets/audit.png" alt="Audit page showing Who and What dropdown filters, Filter, Export CSV, and timestamped document events">
+  <figcaption>Filter audit events by Who and What, then export matching rows to CSV.</figcaption>
 </figure>
 
-Four filters sit under the title: **All events**, **Downloads**, **Corrections**, and **Access denied**. **Filter** narrows the list further. **Export CSV** downloads it.
+## Filter & export audit logs
 
-The columns are **When**, **Who**, **What**, and **Document**. In the picture, **Who** is **Account** on each row. **What** is **Folder created**, **storage purge**, **Folder created** again, and **Renamed**. The times are 00:27, 00:27, 00:23, and 00:21. **Document** is a dash on these rows.
+Use the controls across the top of **Audit** to narrow down events:
 
-Someone says a folder appeared overnight. Open **Audit**, leave **All events** selected, and read the **Folder created** rows. To see only files that were downloaded, select **Downloads**. **Export CSV** saves that view.
+| Control | What it does |
+|---|---|
+| **Who** | Filter by **All people**, a specific user account (`Name (email)`), `System` processing events, or external e-sign / guest share actors |
+| **What** | Filter by **All events** or a specific action type (such as `Document previewed`, `Arriving`, `Read finished`, `schema extraction completed`, `Renamed`, downloads, corrections, or access denials) |
+| **Filter** | Opens additional date/detail filters |
+| **Export CSV** | Downloads the currently filtered audit log as a CSV spreadsheet |
+
+## Table columns
+
+| Column | What it shows |
+|---|---|
+| **When** | Timestamp of the event |
+| **Who** | Signed-in user, system worker, or external signer/guest identifier |
+| **What** | Recorded event badge |
+| **Document** | Target filename or folder (or `—` for workspace-level policy events) |
