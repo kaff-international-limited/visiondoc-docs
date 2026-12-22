@@ -1,8 +1,8 @@
 # 點用 VisionDoc
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/01-how-to-use-visiondoc.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/01-how-to-use-visiondoc.mp4?v=20261116"></video>
-  <figcaption>觀看總覽短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/06-overview-and-sign-in-poster.png" src="../assets/tutorials-2026-12/06-overview-and-sign-in.mp4"></video>
+  <figcaption>觀看最新版 VisionDoc 總覽與顯示設定實機操作短片</figcaption>
 </figure>
 
 <p class="lede">VisionDoc 是公司集中存放、辨識、審批及保護文件的地方。登入後先到圖表報告查看待辦與用量，再到文件庫處理檔案或啟動工作流程。</p>

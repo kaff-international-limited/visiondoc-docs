@@ -2,6 +2,11 @@
 
 # 更換管理員
 
+<figure class="watch">
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/13-audit-and-people-poster.png" src="../assets/tutorials-2026-12/13-audit-and-people.mp4"></video>
+  <figcaption>觀看最新版人員與管理員設定短片</figcaption>
+</figure>
+
 **更換管理員** 是在 **人員與權限（People & Access）** 將某位同事的角色設為 **Admin（管理員）**，或將管理員權限交接給另一位同事。更改角色不會變動原有密碼。
 
 1. 以 **Admin** 帳戶登入 **[https://app.visiondoc.ai](https://app.visiondoc.ai)**，開啟左側 **工作區 → 人員與權限**。

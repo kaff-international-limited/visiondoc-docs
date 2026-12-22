@@ -9,8 +9,8 @@
 </div>
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/17-eform-designer.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/17-eform-designer.mp4?v=20261116"></video>
-  <figcaption>Watch the quick share-link E-form designer overview. For the multi-page visual studio, see <a href="eform-engine.html">eForm Engine (Beta)</a>.</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/12-eform-designer-poster.png" src="../assets/tutorials-2026-12/12-eform-designer.mp4"></video>
+  <figcaption>Watch the updated E-Form Designer walkthrough</figcaption>
 </figure>
 
 **E-form designer** builds a simple questionnaire or intake form and shares it with people outside or inside your company. You do not write code. The page title is **Form Designer**, and the subtitle reads **Build no-code forms with a live preview**.

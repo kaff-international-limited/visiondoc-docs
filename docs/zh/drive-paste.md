@@ -3,8 +3,8 @@
 # 貼上
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/08-paste.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/08-paste.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/07-drive-browse-filter-sort-poster.png" src="../assets/tutorials-2026-12/07-drive-browse-filter-sort.mp4"></video>
+  <figcaption>觀看最新版文件庫資料夾操作短片</figcaption>
 </figure>
 
 <figure class="shot">

@@ -3,8 +3,8 @@
 # 交件連結
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/10-drop-off-link.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/10-drop-off-link.mp4?v=20261116"></video>
-  <figcaption>觀看短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff-poster.png" src="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff.mp4"></video>
+  <figcaption>觀看最新版建立免登入上載連結短片</figcaption>
 </figure>
 
 <figure class="shot">

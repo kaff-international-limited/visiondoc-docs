@@ -2,6 +2,11 @@
 
 # Permissions: who can do what
 
+<figure class="watch">
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/13-audit-and-people-poster.png" src="../assets/tutorials-2026-12/13-audit-and-people.mp4"></video>
+  <figcaption>Watch the updated People & Custom Roles walkthrough</figcaption>
+</figure>
+
 Use **People & access** to manage a person's role and memberships. Use **Permissions** on a folder or document to control access to that content. Use [PII and role masking](pii.md) to hide sensitive values from a role.
 
 These controls answer different questions:

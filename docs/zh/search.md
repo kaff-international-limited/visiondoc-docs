@@ -3,8 +3,8 @@
 # 搜尋
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/13-search.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/13-search.mp4?v=20261116"></video>
-  <figcaption>觀看短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/10-search-and-detail-search-poster.png" src="../assets/tutorials-2026-12/10-search-and-detail-search.mp4"></video>
+  <figcaption>觀看最新版搜尋與內文搜尋實機短片</figcaption>
 </figure>
 
 左側選單的 **搜尋（Search）** 會跨資料夾搜尋你在公司工作區內有權限查閱的所有檔案。

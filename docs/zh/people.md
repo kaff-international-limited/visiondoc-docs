@@ -3,8 +3,8 @@
 # 人員與權限
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/22-people-and-access.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/22-people-and-access.mp4?v=20261116"></video>
-  <figcaption>觀看短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/13-audit-and-people-poster.png" src="../assets/tutorials-2026-12/13-audit-and-people.mp4"></video>
+  <figcaption>觀看最新版人員、群組、職稱與自訂角色短片</figcaption>
 </figure>
 
 **人員與權限（People & Access）** 集中管理可登入公司工作區的同事、角色權限、部門 **群組（Groups）**、**職稱（Titles）**、試算表批次匯入匯出，以及個人上傳配額。

@@ -1,8 +1,8 @@
 # How to use VisionDoc
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/01-how-to-use-visiondoc.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/01-how-to-use-visiondoc.mp4?v=20261116"></video>
-  <figcaption>Watch the overview video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/06-overview-and-sign-in-poster.png" src="../assets/tutorials-2026-12/06-overview-and-sign-in.mp4"></video>
+  <figcaption>Watch the updated VisionDoc overview & Display settings walkthrough</figcaption>
 </figure>
 
 <p class="lede">VisionDoc is where your company keeps, reads, routes, and protects its documents. Sign in, check what needs your attention on the Dashboard, then manage files in Drive or run approvals in Workflow.</p>

@@ -3,8 +3,8 @@
 # Audit
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/21-audit.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/21-audit.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/13-audit-and-people-poster.png" src="../assets/tutorials-2026-12/13-audit-and-people.mp4"></video>
+  <figcaption>Watch the updated Audit & People & Access walkthrough</figcaption>
 </figure>
 
 **Audit** records an immutable trail of workspace activity. The subtitle reads **Every read, move, correction and download, with who did it**.

@@ -3,8 +3,8 @@
 # 稽核記錄
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/21-audit.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/21-audit.mp4?v=20261116"></video>
-  <figcaption>觀看短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/13-audit-and-people-poster.png" src="../assets/tutorials-2026-12/13-audit-and-people.mp4"></video>
+  <figcaption>觀看最新版稽核記錄與人員權限實機短片</figcaption>
 </figure>
 
 **稽核記錄（Audit）** 完整保留工作區內不可篡改的操作歷史，涵蓋每一次查閱、移動、欄位修正、下載及權限變更。

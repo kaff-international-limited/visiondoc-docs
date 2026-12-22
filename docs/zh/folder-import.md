@@ -3,8 +3,8 @@
 # 資料夾匯入
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/26-folder-import.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/26-folder-import.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff-poster.png" src="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff.mp4"></video>
+  <figcaption>觀看最新版文件庫上載與匯入短片</figcaption>
 </figure>
 
 資料夾匯入裝在一部看得到網絡資料夾的電腦上。它登入 [https://app.visiondoc.ai](https://app.visiondoc.ai)，讀那個資料夾，把新檔案上傳。它不會改、也不會刪那個資料夾裡的檔案。

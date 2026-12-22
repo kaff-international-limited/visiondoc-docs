@@ -3,8 +3,8 @@
 # Application folder
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/16-application-folder.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/16-application-folder.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/11-inbox-and-applications-poster.png" src="../assets/tutorials-2026-12/11-inbox-and-applications.mp4"></video>
+  <figcaption>Watch the updated Inbox & Application Folder walkthrough</figcaption>
 </figure>
 
 **Application folder** (`/application-folder`) lists submitted workflow applications and completed decisions across workflows in one archive table.

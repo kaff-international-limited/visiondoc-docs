@@ -3,8 +3,8 @@
 # Inbox & outbox
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/15-inbox-and-outbox.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/15-inbox-and-outbox.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/11-inbox-and-applications-poster.png" src="../assets/tutorials-2026-12/11-inbox-and-applications.mp4"></video>
+  <figcaption>Watch the updated Inbox & Outbox walkthrough</figcaption>
 </figure>
 
 **Inbox & Outbox** tracks every approval workflow in progress or completed. The subtitle reads **Incoming approvals, submitted work, and decisions in one place.**

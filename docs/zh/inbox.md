@@ -3,8 +3,8 @@
 # 收件匣與寄件匣
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/15-inbox-and-outbox.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/15-inbox-and-outbox.mp4?v=20261116"></video>
-  <figcaption>觀看總覽短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/11-inbox-and-applications-poster.png" src="../assets/tutorials-2026-12/11-inbox-and-applications.mp4"></video>
+  <figcaption>觀看最新版收件匣與寄件匣實機短片</figcaption>
 </figure>
 
 **收件匣與寄件匣（Inbox & Outbox）** 集中列出所有進行中及已完成的審批工作，方便你在同一處批核待辦項目或追蹤自己提交的申請。

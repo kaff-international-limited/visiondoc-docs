@@ -3,8 +3,8 @@
 # 設定
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/24-settings.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/24-settings.mp4?v=20261116"></video>
-  <figcaption>觀看短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/14-security-and-settings-poster.png" src="../assets/tutorials-2026-12/14-security-and-settings.mp4"></video>
+  <figcaption>觀看最新版設定、安全中心、角色遮蔽與兌換碼短片</figcaption>
 </figure>
 
 **設定（Settings）** 供管理員配置公司工作區語言、實體檔案編號、資料防護政策、保留期與法律封存、提取欄位、帳單用量及自動化匯入 API。

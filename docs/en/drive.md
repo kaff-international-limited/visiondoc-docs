@@ -3,8 +3,8 @@
 # Drive
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/04-drive.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/04-drive.mp4?v=20261116"></video>
-  <figcaption>Watch the Drive overview video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/07-drive-browse-filter-sort-poster.png" src="../assets/tutorials-2026-12/07-drive-browse-filter-sort.mp4"></video>
+  <figcaption>Watch the updated Drive browsing, view switching & custom columns walkthrough</figcaption>
 </figure>
 
 **Drive** (**Folder** in the left menu) is where your company stores, organizes, previews, and edits documents. You land in **Home**, with built-in folders for **Invoice**, **Quotation**, **Sales Order**, and **Rubbish Bin**.

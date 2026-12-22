@@ -3,8 +3,8 @@
 # 類型
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/07-type.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/07-type.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/07-drive-browse-filter-sort-poster.png" src="../assets/tutorials-2026-12/07-drive-browse-filter-sort.mp4"></video>
+  <figcaption>觀看最新版文件庫排序與檢視短片</figcaption>
 </figure>
 
 <figure class="shot">

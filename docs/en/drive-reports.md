@@ -3,8 +3,8 @@
 # Reports
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/09-reports.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/09-reports.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff-poster.png" src="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff.mp4"></video>
+  <figcaption>Watch the updated Folder Reports & Drop-off walkthrough</figcaption>
 </figure>
 
 <figure class="shot">

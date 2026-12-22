@@ -3,8 +3,8 @@
 # 安全性
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/23-security.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/23-security.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/14-security-and-settings-poster.png" src="../assets/tutorials-2026-12/14-security-and-settings.mp4"></video>
+  <figcaption>觀看最新版安全中心與系統設定實機短片</figcaption>
 </figure>
 
 **安全性** 是你自己的登入，不是公司的名單。標題下面寫 **你的登入資料。**

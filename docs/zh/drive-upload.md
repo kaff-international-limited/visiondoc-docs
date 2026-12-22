@@ -3,8 +3,8 @@
 # 上傳文件
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/12-upload-files.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/12-upload-files.mp4?v=20261116"></video>
-  <figcaption>看短片。這段短片和字幕都是英文。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff-poster.png" src="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff.mp4"></video>
+  <figcaption>觀看最新版上載、報表與免登入上載連結短片</figcaption>
 </figure>
 
 <figure class="shot">

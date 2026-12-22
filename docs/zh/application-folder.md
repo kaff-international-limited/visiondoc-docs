@@ -3,8 +3,8 @@
 # 申請資料夾
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/16-application-folder.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/16-application-folder.mp4?v=20261116"></video>
-  <figcaption>觀看短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/11-inbox-and-applications-poster.png" src="../assets/tutorials-2026-12/11-inbox-and-applications.mp4"></video>
+  <figcaption>觀看最新版收件匣與申請資料夾短片</figcaption>
 </figure>
 
 **申請資料夾（Application folder，`/application-folder`）** 以歸檔列表方式匯總跨流程已提交的申請與最終審批結果。

@@ -3,8 +3,8 @@
 # Folder import
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/26-folder-import.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/26-folder-import.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff-poster.png" src="../assets/tutorials-2026-12/08-drive-upload-reports-dropoff.mp4"></video>
+  <figcaption>Watch the updated Drive upload & import walkthrough</figcaption>
 </figure>
 
 Folder import runs on a computer that can see the network folder. It signs in to [https://app.visiondoc.ai](https://app.visiondoc.ai), reads the folder, and uploads new files. It does not change or delete the files in that folder.

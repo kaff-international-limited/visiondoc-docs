@@ -2,6 +2,11 @@
 
 # PII and role masking
 
+<figure class="watch">
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/14-security-and-settings-poster.png" src="../assets/tutorials-2026-12/14-security-and-settings.mp4"></video>
+  <figcaption>Watch the updated PII, Role Masking & Settings walkthrough</figcaption>
+</figure>
+
 PII means information that can identify a person, such as an identity number, phone number or email address. VisionDoc also lets a company protect extracted business fields, including bank accounts and contact details.
 
 **Detection** finds information in document text. **Masking** decides which values a role may receive. A **watermark** marks an output; it does not hide its content. [File permissions](permissions.md) decide access to the file itself.

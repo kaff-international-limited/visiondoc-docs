@@ -3,8 +3,8 @@
 # Security
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/23-security.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/23-security.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/14-security-and-settings-poster.png" src="../assets/tutorials-2026-12/14-security-and-settings.mp4"></video>
+  <figcaption>Watch the updated Security Centre & Settings walkthrough</figcaption>
 </figure>
 
 **Security** is your own sign-in. The line under the title says **Your sign-in details.** It is not the company list.

@@ -3,8 +3,8 @@
 # 登入
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/02-sign-in.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/02-sign-in.mp4?v=20261116"></video>
-  <figcaption>觀看短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/06-overview-and-sign-in-poster.png" src="../assets/tutorials-2026-12/06-overview-and-sign-in.mp4"></video>
+  <figcaption>觀看最新版登入與主頁實機操作短片</figcaption>
 </figure>
 
 <figure class="shot">

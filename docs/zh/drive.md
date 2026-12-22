@@ -3,8 +3,8 @@
 # 文件庫
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/04-drive.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/04-drive.mp4?v=20261116"></video>
-  <figcaption>觀看文件庫總覽短片（英文旁白及字幕）</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/07-drive-browse-filter-sort-poster.png" src="../assets/tutorials-2026-12/07-drive-browse-filter-sort.mp4"></video>
+  <figcaption>觀看最新版文件庫瀏覽、切換檢視與自訂欄位短片</figcaption>
 </figure>
 
 **文件庫（Drive）** 是公司集中存放、分類、預覽及協作編輯檔案的地方。進入後預設開啟 **Home**，內建 **Invoice**、**Quotation**、**Sales Order** 及 **垃圾桶（Rubbish Bin）**。

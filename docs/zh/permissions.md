@@ -2,6 +2,11 @@
 
 # 權限：誰可以做甚麼
 
+<figure class="watch">
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/13-audit-and-people-poster.png" src="../assets/tutorials-2026-12/13-audit-and-people.mp4"></video>
+  <figcaption>觀看最新版人員權限與自訂角色短片</figcaption>
+</figure>
+
 在 **People & access（人員與權限）** 管理使用者角色、群組及職銜。在資料夾或文件的 **Permissions（權限）** 管理指定內容的存取。在 [PII 與角色遮蔽](pii.md) 設定哪些資料不能讓某個角色看到。
 
 | 控制 | 決定甚麼 | 在哪裡檢查 |

@@ -9,8 +9,8 @@
 </div>
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/17-eform-designer.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/17-eform-designer.mp4?v=20261116"></video>
-  <figcaption>觀看快速分享表單短片。如需多頁視覺化表單引擎，請參閱 <a href="eform-engine.html">eForm Engine (Beta)</a>。</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/12-eform-designer-poster.png" src="../assets/tutorials-2026-12/12-eform-designer.mp4"></video>
+  <figcaption>觀看最新版電子表單設計器實機短片</figcaption>
 </figure>
 
 **電子表單設計器** 用來快速建立無程式碼問卷或收集表，並分享連結予外部或內部填寫。頁面標題是 **表單設計器**，副標題為 **以即時預覽建立無程式碼表單**。

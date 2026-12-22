@@ -3,8 +3,8 @@
 # Settings
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/24-settings.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/24-settings.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/14-security-and-settings-poster.png" src="../assets/tutorials-2026-12/14-security-and-settings.mp4"></video>
+  <figcaption>Watch the updated Settings, Security Centre, Masking & Redeem Code walkthrough</figcaption>
 </figure>
 
 **Settings** is where administrators configure workspace defaults, records numbering, data protection, retention, extraction schemas, billing/usage, and ingestion APIs.

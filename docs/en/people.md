@@ -3,8 +3,8 @@
 # People & access
 
 <figure class="watch">
-  <video controls preload="none" playsinline poster="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/posters/22-people-and-access.jpg?v=20261116" src="https://visiondoc-tutorials.s3.ap-southeast-1.amazonaws.com/videos/22-people-and-access.mp4?v=20261116"></video>
-  <figcaption>Watch the video</figcaption>
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/13-audit-and-people-poster.png" src="../assets/tutorials-2026-12/13-audit-and-people.mp4"></video>
+  <figcaption>Watch the updated People, Groups, Titles & Custom Roles walkthrough</figcaption>
 </figure>
 
 **People & Access** controls who can sign in, their roles, their department **Groups**, their job **Titles**, batch user import/export, and per-user upload quotas.

@@ -2,6 +2,11 @@
 
 # 線上編輯 Office 文件
 
+<figure class="watch">
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/09-drive-online-editing-poster.png" src="../assets/tutorials-2026-12/09-drive-online-editing.mp4"></video>
+  <figcaption>觀看最新版文件庫檢視與線上編輯短片</figcaption>
+</figure>
+
 當公司工作區啟用線上編輯功能後，獲授權用戶可直接在瀏覽器內編輯 Microsoft Office 文件（`.docx`、`.xlsx`、`.pptx`），無需反覆下載再重新上傳。
 
 ## 完整操作流程

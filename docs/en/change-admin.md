@@ -2,6 +2,11 @@
 
 # Change the admin
 
+<figure class="watch">
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/13-audit-and-people-poster.png" src="../assets/tutorials-2026-12/13-audit-and-people.mp4"></video>
+  <figcaption>Watch the updated People & Access management walkthrough</figcaption>
+</figure>
+
 **Change the admin** grants someone the **Admin** role, or transfers administration to another colleague, on **People & Access**. Existing passwords stay unchanged.
 
 1. Sign in at **[https://app.visiondoc.ai](https://app.visiondoc.ai)** as an **Admin** and open **Workspace → People & Access**.

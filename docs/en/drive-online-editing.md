@@ -2,6 +2,11 @@
 
 # Online Office editing
 
+<figure class="watch">
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/09-drive-online-editing-poster.png" src="../assets/tutorials-2026-12/09-drive-online-editing.mp4"></video>
+  <figcaption>Watch the updated Drive document inspection & online editing walkthrough</figcaption>
+</figure>
+
 When online editing is enabled for your company workspace, authorized users can edit Microsoft Office documents (`.docx`, `.xlsx`, `.pptx`) directly in the browser without downloading and re-uploading files.
 
 ## End-to-end flow

@@ -2,6 +2,11 @@
 
 # PII 與角色遮蔽
 
+<figure class="watch">
+  <video controls preload="none" playsinline poster="../assets/tutorials-2026-12/14-security-and-settings-poster.png" src="../assets/tutorials-2026-12/14-security-and-settings.mp4"></video>
+  <figcaption>觀看最新版 PII、角色遮蔽與設定短片</figcaption>
+</figure>
+
 PII 指可識別個人的資料，例如身份證號碼、電話及電郵。VisionDoc 亦可保護已擷取的業務欄位，例如銀行戶口和聯絡人資料。
 
 **偵測** 從文件文字找出資料；**遮蔽** 決定某角色可以收到哪些值；**浮水印** 在輸出加上標記，並不隱藏內容。[文件權限](permissions.md) 則控制能否存取文件本身。
