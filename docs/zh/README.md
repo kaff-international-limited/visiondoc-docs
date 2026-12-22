@@ -39,8 +39,8 @@
 
 | 分組 | 內含頁面 |
 |---|---|
-| **總覽** | [圖表報告](dashboard.md)（連 [AI Token 使用量](ai-usage.md)）、[文件庫](drive.md)、[搜尋](search.md)，以及 [eForm Engine 電子表單引擎 (Beta)](eform-engine.md) *(啟用時顯示)* |
-| **工作流程** | 點擊展開 [啟動流程](start-workflow.md)、[流程設計器 (Beta)](workflow-designer.md)（介面顯示「流程設計工具」）、[收件匣與寄件匣](inbox.md) 及 [電子表單設計器 (Beta)](eform-designer.md) |
+| **總覽** | [圖表報告](dashboard.md)（連 [AI Token 使用量](ai-usage.md)）、[文件庫](drive.md) 及 [搜尋](search.md) |
+| **工作流程** | 點擊展開 [啟動流程](start-workflow.md)、[流程設計器 (Beta)](workflow-designer.md) *(啟用時顯示)*、**流程商店（Workflow Store）** *(啟用時顯示)* 及 [收件匣與寄件匣](inbox.md)；以及整合後的 [eForm Engine 電子表單引擎 (Beta)](eform-engine.md) *(啟用時顯示)* |
 | **工作區** | 點擊展開 **Signing & Share**（內含 [待簽署](signing.md) 及 [分享管理](share-management.md)），以及 [規則與觸發條件](rules.md)、[稽核記錄](audit.md)、[人員與權限](people.md)、[安全性](security.md) 與 [設定](settings.md) |
 
 <figure class="shot">
@@ -50,4 +50,4 @@
 
 負責管理公司的管理員會看到各項設定頁面（**流程設計工具**、**設計電子表格**、**規則**、**人員與權限** 及 **設定**）；一般用戶只會看到其角色獲授權的功能。
 
-畫面右上角的 **系統文字大小**（`小`、`中`、`大`）可調整字體比例；左側選單底部的太陽／月亮切換深淺色介面、**EN／中** 切換系統語言、鈴鐺查看站內通知、字母頭像進入個人 [安全性](security.md)、門圖示登出。每個畫面右下角均有 **詢問（Ask）** AI 助手。
+左側選單底部的 **顯示設定（Display）** 將 **深淺色主題（Theme）** 與 **系統文字大小**（`小`、`中`、`大`）整合於同一處。旁邊的 **EN／中** 可切換系統語言、鈴鐺查看站內通知、字母頭像進入個人 [安全性](security.md)、門圖示登出。每個畫面右下角均有 **詢問（Ask）** AI 助手。

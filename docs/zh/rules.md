@@ -84,3 +84,10 @@
 5. 按 **儲存**。儲存後該觸發規則會列於 **規則** 主頁（可揀選 **Triggering Rule** 篩選查閱、暫停、修改或刪除）。
 
 > **一鍵「不要再通知我」電郵靜音：** 系統寄出的每封提醒電郵底部均附有加密簽章按鈕 **「不要再通知我 · Mute notifications」**，收件人在電郵內按一下即可免登入靜音（或隨時一鍵恢復）提醒通知。
+
+---
+
+## 流程 3：識別規則（Identifier rules）與共用命名計數器
+
+- **識別規則（Identifier rules，`/settings/identifier-rules`）** — 文件入庫時按優先順序（**First-match，命中第一條即停止**）比對 **已有標籤（Existing tag）**、**OCR 內文包含（Content contains）** 或 **AI 描述判斷（AI description）**，自動為文件加上標準化識別標籤（固定字串如 `invoice_hongtu`，或提取欄位範本如 `IN-{invoice_number}`）。若同時於 **設定 → 實體檔案（Records）** 開啟 **Number by tag**，該標籤會直接決定文件套用哪一條獨立流水號序列。
+- **共用命名計數器（Shared Named Counters）** — **規則** 與 **E-Expense 電子報銷** 共用命名自動編號計數器，確保自動化歸檔與審批表單的編號連貫不重複。

@@ -39,8 +39,8 @@ The menu on the left organizes VisionDoc into three main sections (plus optional
 
 | Group | What you will see |
 |---|---|
-| **Overview** | [Dashboard](dashboard.md) (including [AI token usage](ai-usage.md)), [Drive](drive.md) (`Folder`), [Search](search.md), and [eForm Engine (Beta)](eform-engine.md) *(when enabled)* |
-| **Workflow** | Click **Workflow** to expand [Start workflow](start-workflow.md), [Workflow designer (Beta)](workflow-designer.md), [Inbox & outbox](inbox.md), and [E-form designer (Beta)](eform-designer.md) |
+| **Overview** | [Dashboard](dashboard.md) (including [AI token usage](ai-usage.md)), [Drive](drive.md) (`Folder`), and [Search](search.md) |
+| **Workflow** | Click **Workflow** to expand [Start workflow](start-workflow.md), [Workflow designer (Beta)](workflow-designer.md) *(when enabled)*, **Workflow Store** *(when enabled)*, and [Inbox & outbox](inbox.md); plus consolidated [eForm Engine (Beta)](eform-engine.md) *(when enabled)* |
 | **Workspace** | Expand **Signing & Share** for [Signing](signing.md) and [Share management](share-management.md); plus [Rules & triggers](rules.md), [Audit](audit.md), [People & access](people.md), [Security](security.md), and [Settings](settings.md) |
 
 <figure class="shot">
@@ -50,4 +50,4 @@ The menu on the left organizes VisionDoc into three main sections (plus optional
 
 People who manage the company see the configuration tools (**Workflow designer (Beta)**, **E-form designer (Beta)**, **Rules**, **People & access**, and **Settings**). Everyone else sees only what their role allows.
 
-At the top right of the console, **Application text size** (`Small`, `Medium`, `Large`) adjusts reading comfort. At the bottom of the left menu, the sun/moon icon switches light and dark mode, **EN / 中** changes the console language, the bell opens in-app notifications, your initial opens [Security](security.md), and the door signs you out. **Ask** sits at the bottom right of every page.
+At the bottom of the left menu, **Display** groups **Theme** (light/dark mode) and **Application text size** (`Small`, `Medium`, `Large`) in one place. Next to it, **EN / 中** changes the console language, the bell opens in-app notifications, your initial opens [Security](security.md), and the door signs you out. **Ask** sits at the bottom right of every page.

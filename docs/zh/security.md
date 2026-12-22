@@ -27,3 +27,8 @@
 **Passkey** 讓你用 Face ID、Touch ID、Windows Hello 或實物鑰匙登入，不用打密碼。這張圖寫 **此帳號尚未登記 Passkey。** **名稱（可選）** 是你給那條鑰匙的名字，例如「辦公室電腦」。
 
 加了 Passkey 之後，登入頁會有 **使用 Passkey 登入**。
+
+## 登入工作階段管理與文件安全中心
+
+- **工作階段管理（Session Management，`/settings/sessions`）** — 獲授權的管理員可檢視作用中的登入工作階段，並在裝置遺失或異常時即時撤銷。
+- **文件安全（Document Security，`/settings/security`）** — 顯示工作區防護狀態、加密覆蓋率及安全就緒指標。

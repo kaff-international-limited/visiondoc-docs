@@ -16,7 +16,7 @@
 
 ## Top controls & batch import
 
-- **People / Custom Roles** — Switch between managing user accounts and defining custom permission roles.
+- **People / Groups / Titles / Custom Roles** — Use the unified directory tabs across the top of **People & Access** to switch between managing user accounts, department **Groups**, job **Titles**, and **Custom Roles**.
 - **Add department & Add person** — Create a new department group or add an individual user account at the top right.
 - **Show removed users** — Tick to reveal deactivated accounts so you can audit or **Restore** them.
 - **Download template / Import users / Export users** — Download the standard spreadsheet template, batch-import multiple user accounts from Excel/CSV, or export the current directory.

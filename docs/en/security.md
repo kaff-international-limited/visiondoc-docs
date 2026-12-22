@@ -27,3 +27,8 @@ Click **Change password** to save it.
 **Passkeys** lets you sign in with Face ID, Touch ID, Windows Hello, or a hardware key, instead of a password. The picture says **No passkeys on this account yet.** **Nickname (optional)** is the name you give that key, such as "Office laptop".
 
 After you add a passkey, the sign-in page offers **Sign in with a passkey**.
+
+## Session management & Security Centre
+
+- **Active sessions** (`/settings/sessions`) — Permitted administrators can review active sign-in sessions and revoke sessions immediately if a device is lost or compromised.
+- **Document Security** (`/settings/security`) — Displays workspace protection status, encryption coverage, and security readiness indicators.

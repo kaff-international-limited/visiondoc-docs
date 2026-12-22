@@ -84,3 +84,10 @@ A **Triggering Rule** is tied to a specific folder or document in Drive — idea
 5. Click **Save**. Your trigger appears on the **Rules** page (filterable via **Triggering Rule**), where you can pause, edit, or delete it at any time.
 
 > **One-click email mute:** Every reminder email sent by VisionDoc includes a signed **「不要再通知我 · Mute notifications」** button at the bottom so recipients can mute or re-enable non-security reminder emails in one click without signing in.
+
+---
+
+## Flow 3: Identifier rules & shared named counters
+
+- **Identifier rules** (`/settings/identifier-rules`) — Evaluate incoming documents in priority order (**first-match**) using **Existing tag**, **Content contains** (OCR text), or **AI description** (plain-language criteria). The first matching rule stamps a standardized identifier tag (fixed string such as `invoice_hongtu` or template such as `IN-{invoice_number}`). When **Number by tag** is enabled in **Settings → Records**, that tag automatically assigns the document to its own independent running-number sequence.
+- **Shared Named Counters** — Named auto-numbering counters are shared between **Rules** and **E-Expense** so document references stay sequential across workflows and automated filing.

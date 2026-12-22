@@ -16,8 +16,10 @@
 
 | Group | Card | What it controls |
 |---|---|---|
-| **Workspace** | **General** | Company display name, default language, sensitivity options, and workspace defaults |
-| **Workspace** | **Records** | Running record numbers on files, barcode/QR/Data Matrix stickers, and physical shelf locations |
+| **Workspace** | **General** | Company display name, default language, sensitivity options, read-only support contact (`support@visiondoc.ai`), and workspace defaults |
+| **Workspace** | **Records** | Automatic running numbers (Prefix, Digits, **Number by tag**), barcode/QR/Data Matrix stickers, physical shelf locations, and shared **Named Counters** across Rules & E-Expense |
+| **Workspace** | **Redeem code** | Single-use quota and module redemption (`/settings/redeem`) — any signed-in member can redeem a code or QR link to top up named users, storage GB, or AI tokens |
+| **Workspace** | **Workspace Modules** | *(When enabled by Staff)* Self-service module toggles for workspace administrators |
 | **Protection** | **PII** | Sensitive personal data categories detected and who may view them — see [PII and role masking](pii.md) |
 | **Protection** | **Watermark** | Visible and forensic tracing watermarks on exported files — see [Watermark tutorial and samples](watermark.md) |
 | **Protection** | **Role Masking** | Per-role field and pattern redaction rules — see [PII and role masking](pii.md) |
@@ -29,7 +31,7 @@
 
 ## Branded notification emails & one-click email mute
 
-VisionDoc sends branded HTML emails for workflow stage assignments, overdue workflow reminders, e-signature invitations, and [Triggering Rules](rules.md).
+On cloud workspaces using VisionDoc's managed email service, **email notifications are enabled automatically for all users by default** (sent from `no-reply@visiondoc.ai` with SPF/DMARC alignment). VisionDoc sends branded HTML emails for workflow stage assignments, overdue workflow reminders, e-signature invitations, and [Triggering Rules](rules.md).
 
 Every non-security notification email includes a signed one-click button in the footer: **「不要再通知我 · Mute notifications」**.
 

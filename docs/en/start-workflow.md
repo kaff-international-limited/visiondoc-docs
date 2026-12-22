@@ -26,3 +26,5 @@ Depending on how the workflow was configured by an administrator in **[Workflow 
    - Click **Start**. VisionDoc creates the workflow record, routes Step 1 to the configured role, user, group, title, or external signer, and sends an automatic branded notification email.
 
 Track everything you submit — or withdraw a pending request — in **[Inbox & outbox](inbox.md)**. If an admin moves a workflow to **Reserved** in **Workflow Designer (Beta)**, it is temporarily hidden from **Start Workflow** until re-published.
+
+> **Plan scope:** **Starter** and **Advance** bundle workspaces include the built-in **E-Expense** workflow only. Custom workflows, **Workflow Designer (Beta)**, and **Workflow Store** (`/workflows/store`) are available on Full Function or explicitly enabled workspaces.

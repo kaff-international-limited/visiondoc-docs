@@ -25,6 +25,11 @@ Use the controls across the top of **Audit** to narrow down events:
 | **Filter** | Opens additional date/detail filters |
 | **Export CSV** | Downloads the currently filtered audit log as a CSV spreadsheet |
 
+## Who can see what (Audit scope)
+
+- **Built-in Admin** — Can view and filter audit history across **all users** in the company workspace.
+- **Standard / non-admin users** — Can view **only their own** audit entries; filtering or querying other colleagues' activity is blocked automatically.
+
 ## Table columns
 
 | Column | What it shows |
