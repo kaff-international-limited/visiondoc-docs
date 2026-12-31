@@ -19,7 +19,7 @@
 
 授予使用者權限不會同時開啟公司模組，也不會自動把該人加入審批流程。可以打開文件，亦不代表可以看到所有敏感欄位。
 
-## 使用者權限：10 項中英對照
+## 16 項使用者權限中英對照
 
 權限代碼是系統識別值，不會隨語言改變。以下列出英文名稱、中文意思和代碼；畫面仍顯示英文或代碼時，可用這裡對照。勾選一項不代表同時擁有其他項目，亦不代表可以存取所有文件。
 
@@ -35,6 +35,12 @@
 | AI email drafting | AI 電郵草擬 | `assistant:email_draft` |
 | Run workbench skills | 執行工作台技能 | `workbench:run` |
 | Secure download/print | 安全下載／列印 | `download:secure` |
+| View all company workflows | 查看公司全部流程 | `workflow:view_all` |
+| Delete Workflow | 刪除工作流程 | `workflow:delete` |
+| Create sales pitch decks | 建立銷售簡報 | `sales_pitch:create` |
+| Design eForms | 設計電子表格 | `eform:design` |
+| Use eForms | 使用電子表格 | `eform:use` |
+| View platform AI usage | 查看平台 AI 使用量 | `usage:view_platform` |
 
 ### 1. 讀取雲端／文件 — drive:read
 
@@ -98,6 +104,30 @@
 
 例如員工獲准下載一份文件，得到的仍可能是遮蔽後或帶浮水印的版本。這項**不是下載未遮蔽原檔的豁免權**。無法安全產生輸出時，系統可以拒絕提供。
 
+### 11. 查看公司全部流程 — workflow:view_all
+
+可在[收件匣與寄件匣](inbox.md)切換至全公司範圍。審批仍須按目前步驟的指派處理。
+
+### 12. 刪除工作流程 — workflow:delete
+
+可刪除從[工作流程商店](workflow-store.md)安裝的流程。匯入範本則需要 `settings:edit`。
+
+### 13. 建立銷售簡報 — sales_pitch:create
+
+可查找公司資料並建立[私人簡報草稿](sales-pitch.md)。下載需有 `download:secure` 權限。
+
+### 14. 設計電子表格 — eform:design
+
+可管理及設計[電子表格範本](eform-engine.md)。另須核對表格的存取設定。
+
+### 15. 使用電子表格 — eform:use
+
+可填寫並提交獲授權使用的表格。
+
+### 16. 查看平台 AI 使用量 — usage:view_platform
+
+可查看公司整體的 [AI 使用量](ai-usage.md)，包括其他成員的請求。
+
 ## 內置角色的預設權限
 
 以下是尚未套用自訂角色、群組／職銜及個人例外的預設。**有** 表示該權限代碼在角色清單內，不代表公司功能已啟用或所有文件都可以操作。
@@ -114,6 +144,12 @@
 | AI 電郵草擬 | 無 | 無 | 有 |
 | 執行工作台技能 | 無 | 有 | 有 |
 | 安全下載／列印 | 有 | 有 | 有 |
+| 查看公司全部流程 | 無 | 無 | 有 |
+| 刪除工作流程 | 無 | 無 | 有 |
+| 建立銷售簡報 | 無 | 無 | 有 |
+| 設計電子表格 | 無 | 無 | 有 |
+| 使用電子表格 | 有 | 有 | 有 |
+| 查看平台 AI 使用量 | 無 | 無 | 有 |
 
 **Uploader 並非唯讀角色。** 若某人只應讀取及下載，可用 Uploader 作基礎，建立包含 `drive:read`、`download:secure` 的自訂角色，再檢查群組、職銜和個人例外有沒有加入其他能力。不要用 Admin 基礎角色測試受限帳戶，因為 Admin 可略過文件規則及角色遮蔽。`reviewer` 是 `compliance` 的別名，並非第四種內置角色。
 

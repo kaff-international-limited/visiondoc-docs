@@ -26,3 +26,5 @@ Use **EN English** (or **中 繁體中文**) at the top right of the card to swi
 - **Forgot Password** — Click **Forgot Password** below **Log In**, enter your account email, and follow the one-time reset link sent to your inbox to choose a new password (password rules are listed in [Security](security.md)).
 - **Sign in with a passkey** — After registering Face ID, Touch ID, Windows Hello, or a hardware security key in **[Security](security.md)**, click **Sign in with a passkey** for passwordless sign-in.
 - **Sign out** — Click the door icon at the bottom of the left menu to end your session in this browser.
+
+Received a link or QR code? [Check whether it opens a new workspace or adds to an existing company](invitation-and-code.md) before using it.

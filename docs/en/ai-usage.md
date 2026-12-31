@@ -19,7 +19,7 @@ Open **Dashboard**, find **Estimated AI Token Used**, and click **View usage** (
 ## Personal Usage vs Platform Usage
 
 - **Personal Usage** — Shows your own AI requests and token breakdown. Available to every signed-in user.
-- **Platform Usage** — Aggregates AI token consumption across the entire company workspace, including which team member triggered each request. Available to workspace administrators (`settings:edit` / `settings:view`).
+- **Platform Usage** — See AI consumption and requests across your company. This tab requires [View platform AI usage](permissions.md) (`usage:view_platform`).
 
 ## Token summary & pie chart breakdown
 
@@ -51,3 +51,5 @@ In **Recent Usage**, narrow down individual AI calls using:
 - **From date** and **To date**
 - **Apply to** (filter by target filename, form, or workflow)
 - **User** *(in Platform Usage)* — inspect requests from a specific colleague
+
+**Preview** · [Dashboard statistics and AI usage alerts](statistics-preview.md)

@@ -33,7 +33,7 @@
 |---|---|
 | **角色（Role）＋ 儲存（Save）** | 指派 `Admin`、`Compliance`、`Uploader` 或自訂角色後按 **Save** 生效 |
 | **Title 與 Group 下拉選單** | 指派該同事的職稱與所屬部門群組 |
-| **Named（具名席位）** | 控制該帳戶是否佔用可登入的 **Named user** 授權席位 |
+| **具名（Named）** | 具名帳戶佔用一個登入席位。非具名（Non-Named）帳戶無法登入，也不佔用具名席位。Starter 及 Advance 的具名席位用盡後，仍可新增非具名帳戶。 |
 | **ⓘ Info** | 檢視該帳戶的實際生效權限（Effective permissions）及更新帳戶電郵／基本資料 |
 | **Quota Config（配額設定）** | 設定或調整該用戶的個人上傳容量配額 |
 | **Reset password（重設密碼）** | 由管理員發出一次性臨時密碼（自己的那一列不會顯示；更改個人密碼請到 [安全性](security.md)） |

@@ -7,23 +7,27 @@
   <figcaption>Watch the updated Search & Detail Search walkthrough</figcaption>
 </figure>
 
-**Search** in the left menu searches across all folders you have permission to view in your company workspace.
+Search across the files you can access in this workspace.
 
 <figure class="shot">
   <img src="assets/search.png" alt="Search window with Name, Content, and Tag">
   <figcaption>Search by filename, OCR document content, or tags.</figcaption>
 </figure>
 
-Type in **Search by name, content, or tag…** and filter by:
+## Find a file
 
-| Mode | What it finds |
+1. Choose **Search** in the left menu or press **Ctrl+K** (Windows) or **⌘K** (Mac). Enter at least two characters, such as `INV-2048`.
+2. Use **Match by** to narrow the results. Choose **All matches** if you are unsure where the words appear.
+3. Select a file to open it, or select **See all results** to compare matches in **Smart Search**. The full results page offers **Keyword** mode. Choose a result to see the matching text and source.
+
+| Match by | Try this when… |
 |---|---|
-| **Name** | Files whose filename matches your query |
-| **Content** | Full-text and semantic matches inside PDFs, scanned tables, and Office documents — even when the filename does not contain the word |
-| **Tag** | Documents carrying a manual or rule-applied `#tag` |
+| **Name** | You remember part of the filename, such as `2048`. |
+| **Content** | The supplier's name is printed inside the document. Scans must have readable, indexed text. |
+| **Tag** | You know a tag applied by a colleague or a rule. |
 
-## In-document search highlights & Ask AI history
+## Check a match in context
 
-- **Searchable PDF & scanned-table highlights** — Opening a matched PDF or scanned document highlights matched text and table cells directly inside the document preview so you can jump between occurrences.
-- **Ask AI assistant & conversation history** — Click **Ask** at the bottom right of any page to ask natural-language questions grounded in your permitted documents. You can reopen previous **Ask** threads from its built-in conversation history, and monitor AskAI token consumption in **[AI token usage](ai-usage.md)**.
-- **Folder filter vs global Search** — Note that **Search files…** inside Drive filters only the currently open folder, whereas **Search** in the left menu searches across your entire permitted library.
+Select **View document details**. Use **Previous match** and **Next match** to move through the preview, then **Back to search results** to compare another file. Where page positions are missing, use the recognised text. A filename or tag match may have no highlighted words on the page.
+
+If a file is missing, try fewer words, switch to **All matches** and check that the file has been processed and you have access. **Search files…** in [Drive](drive.md) only filters the open folder. To ask a question across files, use the [AI Assistant](ask.md).

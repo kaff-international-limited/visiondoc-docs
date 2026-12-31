@@ -4,6 +4,7 @@
 
 * [點用 VisionDoc](README.md)
 * [登入](sign-in.md)
+* [方案邀請與兌換碼](invitation-and-code.md)
 
 ## 總覽
 
@@ -20,11 +21,15 @@
     * [上傳資料夾](drive-upload-folder.md)
     * [上傳文件](drive-upload.md)
 * [搜尋](search.md)
+* [AI 助手](ask.md)
+* [銷售簡報](sales-pitch.md)
 
 ## 工作流程
 
 * [啟動流程](start-workflow.md)
+* [工作流程商店](workflow-store.md)
 * [收件匣與寄件匣](inbox.md)
+* [電子報銷](expense.md)
 * [申請資料夾](application-folder.md)
 * [eForm Engine 電子表單引擎 (Beta)](eform-engine.md)
 * [電子表單設計器 (Beta)](eform-designer.md)
@@ -40,6 +45,7 @@
 * [權限：誰可以做甚麼](permissions.md)
 * [更換管理員](change-admin.md)
 * [安全性](security.md)
+* [安全中心與簽章驗證](security-centre.md)
 * [設定](settings.md)
 * [浮水印教學與樣本](watermark.md)
 * [PII 與角色遮蔽](pii.md)
@@ -51,3 +57,10 @@
 ## 從網絡資料夾匯入
 
 * [資料夾匯入](folder-import.md)
+
+## 功能預覽
+
+* [文件密碼鎖與虛擬群組](drive-preview.md)
+* [統計圖表與 AI 用量提醒](statistics-preview.md)
+* [擴充範本與審批路線](workflow-preview.md)
+* [影片分析與 Markdown 報告](video-explainer.md)

@@ -14,13 +14,14 @@ This is the first page after you sign in. The subtitle says **Workspace activity
   <figcaption>Dashboard usage summary with direct links to View usage and View all documents.</figcaption>
 </figure>
 
-## The three tabs
+## Workspace tabs
 
 | Tab | Where it goes |
 |---|---|
 | **Dashboard** | This overview page |
 | **Tasks** | Work waiting for you in [Inbox & outbox](inbox.md) |
 | **Workflows** | Published flows you can launch — same as [Start workflow](start-workflow.md) |
+| **Workflow Store** (when enabled) | Browse and install [workflow templates](workflow-store.md) |
 
 ## Usage
 
@@ -40,3 +41,5 @@ Three cards under **Jobs** jump straight into **[Inbox & outbox](inbox.md)**:
 | **Pending** | Approvals and reviews currently waiting for your decision |
 | **Processing** | Documents or tasks actively being processed |
 | **Submitted** | Workflow items you have submitted |
+
+**Preview** · [Dashboard statistics and AI usage alerts](statistics-preview.md)

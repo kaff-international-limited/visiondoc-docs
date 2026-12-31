@@ -34,13 +34,19 @@ Tick a file's checkbox (or **right-click** any folder or file) to access documen
 
 | Action | What it does |
 |---|---|
-| **View details & Extraction Accuracy %** | Double-click a file and click **View details** to inspect extracted fields with color-coded **[Extraction Accuracy % badges](drive-view.md)**, **Versions**, **Workflow**, **Audit**, and **Share** |
+| **View details** | Double-click a file and choose **View details** to check [extracted fields and accuracy](drive-view.md), versions, audit and sharing. The **Workflow** tab appears in workspaces with general workflows enabled. |
 | **Edit online** | Collaboratively edit `.docx`, `.xlsx`, and `.pptx` files in a browser tab — see **[Online Office editing](drive-online-editing.md)** |
 | **Convert to PDF / Convert to Office** | Convert an Office file to PDF (or convert a PDF into an editable Office file) right inside the folder |
 | **Trigger** *(Admin, right-click)* | Create a folder- or file-scoped **[Triggering Rule](rules.md)** with AI-drafted branded email reminders |
 | **Keep period** *(Admin, right-click)* | Configure retention or accept AI keep-period suggestions — see **[Retention](retention.md)** |
 | **Copy / Move to… / Paste** | Copy or relocate files across folders |
-| **Delete** | Moves deleted files into **Rubbish Bin** after confirmation (system folders `Home`, `Invoice`, `Quotation`, and `Sales Order` cannot be deleted) |
+| **Delete** | With write access, select the items and click **Delete** or press the Delete key. Read the list before confirming. The shortcut is inactive while typing or using a dialog. System folders are protected. |
 | **Rename / Rename with AI** | Rename one item, or select two or more processed files to batch-suggest names via **Rename with AI** |
 | **Download / Export ▾** | Download the file (subject to [Watermark](watermark.md) and [PII masking](pii.md)) or export extracted fields to **CSV** / **Excel** |
 | **Permissions / Re-read folder / Ask about these** | Edit folder/file ACLs, re-run OCR/extraction on a folder, or send selected files to **Ask** |
+
+## Check files before taking action
+
+Open [Document security](security-centre.md) above the preview to verify a signed file. Select multiple files to [compare them with the AI Assistant](ask.md). When deleting a folder, check its contents first. Deletion can affect everything inside.
+
+**Preview** · [Password locks and document groups](drive-preview.md)

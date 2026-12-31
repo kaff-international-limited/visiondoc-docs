@@ -23,7 +23,7 @@ A permission grant does not enable a company module or appoint someone as a work
 
 ## Every user permission
 
-These are the ten permission IDs in the application catalog. A permission enables a capability, not access to every document or an otherwise disabled company module. For the Chinese names and worked examples, see the [Traditional Chinese permission reference](../zh/permissions.html).
+The 16 permissions below control individual capabilities. Company modules and document access rules also apply. For the Chinese names and examples, see the [Traditional Chinese permission reference](../zh/permissions.html).
 
 | Permission ID | Name | What it covers and what to check |
 |---|---|---|
@@ -37,6 +37,12 @@ These are the ten permission IDs in the application catalog. A permission enable
 | `assistant:email_draft` | AI email drafting | Draft email subject and body from accessible selections. Also requires `assistant:use` and `drive:read`; attachment downloads require download access. Produces a reviewable draft, not an automatically sent email or workflow notification. |
 | `workbench:run` | Run workbench skills | List/run available workbench skills and access their artifacts. A skill may additionally need document-read or assistant access. This is separate from ordinary assistant chat. |
 | `download:secure` | Secure download/print | Controlled file output, subject to the relevant download/print action, document state, watermark and masking policy. Does not grant an unmasked-original exception. |
+| `workflow:view_all` | View all company workflows | Switch to company scope in [Inbox & outbox](inbox.md). Decisions still depend on the current assignment. |
+| `workflow:delete` | Delete Workflow | Remove installed [Workflow Store](workflow-store.md) templates. Importing requires `settings:edit`. |
+| `sales_pitch:create` | Create sales pitch decks | Research companies and create [private presentation drafts](sales-pitch.md). Downloading requires `download:secure`. |
+| `eform:design` | Design eForms | Manage [eForm templates](eform-engine.md) and their design. Check form access rules separately. |
+| `eform:use` | Use eForms | Fill out and submit forms made available to you. |
+| `usage:view_platform` | View platform AI usage | View [AI usage](ai-usage.md) across the company, including requests by other members. |
 
 ## Start with the person's role
 
@@ -52,6 +58,12 @@ The built-in defaults are below. A custom role, group/title role or individual o
 | Look up watermarks / run workbench actions | No | Yes | Yes |
 | Draft email with the assistant | No | No | Yes |
 | Edit company settings | No | No | Yes |
+| View all company workflows | No | No | Yes |
+| Delete Workflow | No | No | Yes |
+| Create sales pitch decks | No | No | Yes |
+| Design eForms | No | No | Yes |
+| Use eForms | Yes | Yes | Yes |
+| View platform AI usage | No | No | Yes |
 
 These are application capabilities, subject to the company's enabled features and applicable file controls. **Uploader is not a read-only role.** For a person who should only read and download, create a custom role based on Uploader with those permissions, then check that memberships and overrides do not add writing. Do not use an Admin base role to test restrictions: Admin bypasses file ACL and role masking.
 

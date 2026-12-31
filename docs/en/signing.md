@@ -14,25 +14,19 @@
   <figcaption>Signing inbox with All, Active, and Cancelled filter tabs and Status badges.</figcaption>
 </figure>
 
-## End-to-end signing flow
+## Send a request and check each recipient
 
-1. **Send for e-Sign**:
-   - Open any document in **Drive** and click **Request e-Sign** (or trigger an external signature step from [Workflow designer (Beta)](workflow-designer.md) or a [Drop-off link](drive-dropoff.md) with **Then request e-sign**).
-   - Add one or more signers (name and email). When sent, VisionDoc delivers a concise, branded e-sign invitation email and shows a confirmation toast naming the recipient email addresses (`Signing links e-mailed (...)`).
-2. **Filter by status in Signing**:
-   - Use the top-right tabs — **All (N)**, **Active (N)**, and **Cancelled (N)** — to focus on open requests or inspect cancelled/declined ones.
-3. **Remind, Resend, or Cancel**:
-   - Use **Actions** on any **Active** row to send a reminder email, resend the signing link, or **Cancel** the request. Cancelled or declined requests automatically move into the **Cancelled** tab.
+1. In **Folder**, open the document and select **Request e-Sign**. Enter each signer's name and email, check the addresses and send. A [workflow step](workflow-designer.md) or a [drop-off link](drive-dropoff.md) can also start a request.
+2. Open **Workspace → Signing & Share → Signing**. Use **All**, **Active** or **Cancelled**. The last tab includes declined requests. Check **Expiry** before following up.
+3. Under **Actions**, select the **ⓘ** button beside the request. Each recipient has two independent results.
 
-## Columns in Pending signatures
-
-| Column | What it shows |
+| Column | How to read it |
 |---|---|
-| **Title** | Document or signature request title |
-| **Status** | Current request state (`Active`, `Cancelled`, or `Declined`) |
-| **Not signed** | Signer email addresses still pending signature |
-| **Sent & Last reminder** | When the invitation and most recent reminder went out |
-| **Expiry** | Deadline after which the signing link expires |
-| **Actions** | **Remind**, **Resend**, or **Cancel** |
+| **Email** | **Sent** means a successful send was recorded. Inbox delivery and reading are still unconfirmed. **Failed** means the send failed. **Unknown** means the result is unavailable. |
+| **Signature** | **Pending** means the recipient has yet to sign. **Signed** and **Declined** record their decision. |
 
-To audit or revoke external document share links and guest drop-off links, open **[Share management](share-management.md)** right below **Signing**.
+For example, **Sent** and **Pending** on the same row means you can follow up with that signer. Check **Last reminder** before choosing **Remind**. Use **Resend** if a fresh email is needed. These actions apply to the request and depend on your permissions.
+
+If a resend is partial or unconfirmed, reopen **ⓘ** and check which addresses were affected before sending again. Ask an administrator to check email settings if the service is unconfigured. **Cancel** prevents anyone still waiting from signing.
+
+Once signing is complete, [verify the file and platform seal](security-centre.md). To revoke a shared file link, use [Share management](share-management.md).

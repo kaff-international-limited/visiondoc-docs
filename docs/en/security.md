@@ -7,7 +7,7 @@
   <figcaption>Watch the updated Security Centre & Settings walkthrough</figcaption>
 </figure>
 
-**Security** is your own sign-in. The line under the title says **Your sign-in details.** It is not the company list.
+Open **Security** to change your password, register a passkey or manage sign-ins. For file verification, use the [Security Centre guide](security-centre.md).
 
 <figure class="shot">
   <img src="assets/security.png" alt="Security page with change password and an empty passkey list">
@@ -17,7 +17,7 @@
 **Change your password** asks for **Current password**, **New password**, and **Confirm new password**. The new password must be:
 
 - At least 12 characters
-- No longer than 72 characters of storage
+- At most 72 bytes. Some characters take more than one byte.
 - At least 5 different characters
 - Not a password lots of people use
 - Not containing your name or email
@@ -28,7 +28,10 @@ Click **Change password** to save it.
 
 After you add a passkey, the sign-in page offers **Sign in with a passkey**.
 
-## Session management & Security Centre
+## End an active session
 
-- **Active sessions** (`/settings/sessions`) — Permitted administrators can review active sign-in sessions and revoke sessions immediately if a device is lost or compromised.
-- **Document Security** (`/settings/security`) — Displays workspace protection status, encryption coverage, and security readiness indicators.
+If you can edit settings, open **Security → Session management → Manage and end user sessions**. Under **Your session**, choose **Sign out** to leave this browser. You can also sign out directly from the left menu.
+
+If you can manage **Other people**, search by name or email. Check the account carefully before choosing **End sessions**. This signs the person out on all devices. The account stays active and they can sign in again.
+
+To check a signed file or review the company's protection records, see [Security Centre and signature verification](security-centre.md).

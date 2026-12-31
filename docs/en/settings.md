@@ -18,8 +18,8 @@
 |---|---|---|
 | **Workspace** | **General** | Company display name, default language, sensitivity options, read-only support contact (`support@visiondoc.ai`), and workspace defaults |
 | **Workspace** | **Records** | Automatic running numbers (Prefix, Digits, **Number by tag**), barcode/QR/Data Matrix stickers, physical shelf locations, and shared **Named Counters** across Rules & E-Expense |
-| **Workspace** | **Redeem code** | Single-use quota and module redemption (`/settings/redeem`) — any signed-in member can redeem a code or QR link to top up named users, storage GB, or AI tokens |
 | **Workspace** | **Workspace Modules** | *(When enabled by Staff)* Self-service module toggles for workspace administrators |
+| **Protection** | [Security Centre](security-centre.md) | Review coverage, check server key configuration and verify the workspace. |
 | **Protection** | **PII** | Sensitive personal data categories detected and who may view them — see [PII and role masking](pii.md) |
 | **Protection** | **Watermark** | Visible and forensic tracing watermarks on exported files — see [Watermark tutorial and samples](watermark.md) |
 | **Protection** | **Role Masking** | Per-role field and pattern redaction rules — see [PII and role masking](pii.md) |
@@ -28,6 +28,8 @@
 | **This Workspace** | **Usage & Billing** | Storage/OCR allowances, plan & seats (for per-feature AI token pie charts, see [AI token usage](ai-usage.md)) |
 | **This Workspace** | **Custom Roles** | Custom permission combinations beyond built-in Admin, Compliance, and Uploader — see [Permissions](permissions.md) |
 | **This Workspace** | **Ingest API & API (Swagger)** | JWT credentials to upload files programmatically into target folders (`/settings/ingest-api`) and interactive Swagger API documentation |
+
+Any signed-in member can [redeem a code for the current company](invitation-and-code.md). Check the workspace before using a QR link.
 
 ## Branded notification emails & one-click email mute
 

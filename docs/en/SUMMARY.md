@@ -4,6 +4,7 @@
 
 * [How to use VisionDoc](README.md)
 * [Sign in](sign-in.md)
+* [Bundle invitations & redeem codes](invitation-and-code.md)
 
 ## Overview
 
@@ -20,11 +21,15 @@
     * [Upload folder](drive-upload-folder.md)
     * [Upload files](drive-upload.md)
 * [Search](search.md)
+* [AI Assistant](ask.md)
+* [Sales Pitch Deck](sales-pitch.md)
 
 ## Workflow
 
 * [Start workflow](start-workflow.md)
+* [Workflow Store](workflow-store.md)
 * [Inbox & outbox](inbox.md)
+* [E-Expense](expense.md)
 * [Application folder](application-folder.md)
 * [eForm Engine (Beta)](eform-engine.md)
 * [E-form designer (Beta)](eform-designer.md)
@@ -40,6 +45,7 @@
 * [Permissions: who can do what](permissions.md)
 * [Change the admin](change-admin.md)
 * [Security](security.md)
+* [Security Centre & signature verification](security-centre.md)
 * [Settings](settings.md)
 * [Watermark tutorial and samples](watermark.md)
 * [PII and role masking](pii.md)
@@ -51,3 +57,10 @@
 ## Files from a network folder
 
 * [Folder import](folder-import.md)
+
+## Feature previews
+
+* [Password locks & document groups](drive-preview.md)
+* [Statistics & AI usage alerts](statistics-preview.md)
+* [Templates & approval routes](workflow-preview.md)
+* [Video Explainer](video-explainer.md)

@@ -573,6 +573,22 @@ body {
     font-size: 28px;
   }
 
+  .markdown-section {
+    overflow-wrap: anywhere;
+  }
+
+  .markdown-section table {
+    display: block;
+    overflow-x: auto;
+    overflow-wrap: normal;
+  }
+
+  .markdown-section table th,
+  .markdown-section table td {
+    padding: 8px 10px;
+    min-width: 6em;
+  }
+
   .book-header .lang-switch {
     right: 8px;
   }

@@ -96,7 +96,7 @@ Use the top toolbar to finish and verify the template:
 2. Upload a receipt, quotation, or supporting PDF/image into the form's attachment control. VisionDoc runs OCR/extraction and offers **AI autofill** suggestions for mapped fields.
 3. **Always verify AI suggestions** before accepting them, complete remaining required fields, and draw your handwritten signature if required.
 4. Click **Save draft** to continue later, or **Submit** to finalize your record:
-   - If the form is linked to an approval workflow, submitting creates an approval task in the assigned reviewer's **[Inbox & outbox](inbox.md)** and sends a branded notification email.
+   - If the form is linked to an approval workflow, submitting creates an approval task in the assigned reviewer's **[Inbox & outbox](inbox.md)** and may send an email if notifications are enabled for that step.
    - Remember: **Submitted** means handed in; the record becomes **Approved** only after the workflow steps finish.
 5. Open **Export as…** on a record or template to download:
    - **Word (.docx) or PDF** — Choose **Formal document (auto-paginated A4)** for clean multi-page tables with repeating headers and expandable long text, or **Follow Designer canvas positions** for fixed-coordinate form layouts.

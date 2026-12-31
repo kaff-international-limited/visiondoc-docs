@@ -33,7 +33,7 @@
 |---|---|
 | **Role + Save** | Assign `Admin`, `Compliance`, `Uploader`, or a custom role, then click **Save** |
 | **Title & Group** | Assign the person's job title and department group |
-| **Named** | Controls whether the account occupies a sign-in **Named user** seat |
+| **Named** | A **Named** account uses a sign-in seat. A **Non-Named** account has no sign-in access and uses no named seat. Starter and Advance allow you to add Non-Named accounts even when all named seats are in use. |
 | **ⓘ Info** | Inspect effective permissions and update user details / email address |
 | **Quota Config** | Set or adjust the user's upload storage quota |
 | **Reset password** | Generates a one-time replacement password (absent on your own row — use [Security](security.md) to change your own password) |

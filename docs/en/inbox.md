@@ -16,8 +16,8 @@
 
 ## How approvals move through Inbox & Outbox
 
-1. **Automatic notification** — When a workflow reaches a stage assigned to your role, user account, group, or job title, the badge next to **Inbox & Outbox** updates and VisionDoc emails a branded notification link.
-2. **Choose personal vs company-wide scope** *(Admins)* — Workspace administrators can toggle between **User — my workflows** (items involving you) and **Admin — all company workflows** (oversight across the entire company).
+1. **Find your task** — When a step is assigned to you, your role, group or title, check the count beside **Inbox & Outbox**. You may also receive an email if notifications are enabled for that step.
+2. **Choose the scope** — With [View all company workflows](permissions.md), switch between your own workflows and the company view. You can only decide a step when you are eligible to act on it.
 3. **Review & decide (`Waiting for you`)** — Open any pending item to inspect its attached document, extracted fields, or submitted [eForm Engine (Beta)](eform-engine.md) answers and AI review flags, then **Approve** or **Return / Reject** with comments.
 4. **Withdraw or Terminate**:
    - **Withdraw** — Submitters can withdraw their own pending request (`Requester withdrew`).
@@ -31,3 +31,5 @@
 | **Field search (`Last Submitted by` / `Assigned to` / record)** | Pick which field to search and type keywords in **Search selected field** |
 | **Type / Status / Created from – to** | Filter by workflow definition, status (`Draft`, `Pending`, `Approved`, `Rejected`, `Returned`, `Completed`, `Cancelled`, `Requester withdrew`, `Terminated by admin`), and dates |
 | **Export CSV & Export Excel** | Download the filtered workflow records as `.csv` or `.xlsx` |
+
+**Preview** · [Expanded templates and approval routes](workflow-preview.md)
