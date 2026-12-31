@@ -31,6 +31,7 @@
 ## 常用操作
 
 - [開通公司工作區或兌換配額](invitation-and-code.md)
+- [還原文件舊版本](drive-versions.md)或[讓客戶填寫表格](eform-sharing.md)
 - [用 AI 助手比較文件](ask.md)
 - [附上收據並提交電子報銷](expense.md)
 - [查核簽署邀請寄送狀態](signing.md)或[驗證已簽署的檔案](security-centre.md)
@@ -44,11 +45,12 @@
 
 ## 左側選單
 
-左側選單分為三個主要部分（以及按公司啟用的模組，例如 **[eForm Engine (Beta)](eform-engine.md)**）：
+左側選單會按你的權限及公司已啟用的模組顯示可用工具。
 
 | 分組 | 內含頁面 |
 |---|---|
 | **總覽** | [圖表報告](dashboard.md)（連 [AI Token 使用量](ai-usage.md)）、[文件庫](drive.md) 及 [搜尋](search.md) |
+| **選用模組** | [銷售簡報](sales-pitch.md)、[收款文件包](receipt-pack.md)、[休假申請](leave.md)及[招標監察](tender-watch.md) |
 | **工作流程** | 開啟[開始工作流程](start-workflow.md)或[收件匣與寄件匣](inbox.md)。啟用後亦可使用[工作流程商店](workflow-store.md)分頁、[流程設計器 (Beta)](workflow-designer.md)及 [eForm Engine (Beta)](eform-engine.md)。 |
 | **工作區** | 點擊展開 **Signing & Share**（內含 [待簽署](signing.md) 及 [分享管理](share-management.md)），以及 [規則與觸發條件](rules.md)、[稽核記錄](audit.md)、[人員與權限](people.md)、[安全性](security.md) 與 [設定](settings.md) |
 
@@ -60,8 +62,6 @@
 負責管理公司的管理員會看到各項設定頁面（**流程設計工具**、**設計電子表格**、**規則**、**人員與權限** 及 **設定**）；一般用戶只會看到其角色獲授權的功能。
 
 左側選單底部的 **顯示設定（Display）** 將 **深淺色主題（Theme）** 與 **系統文字大小**（`小`、`中`、`大`）整合於同一處。旁邊的 **EN／中** 可切換系統語言、鈴鐺查看站內通知、字母頭像進入個人 [安全性](security.md)、門圖示登出。如已啟用，可按右下角的 **詢問** 開啟 [AI 助手](ask.md)。
-
-如公司已啟用[銷售簡報](sales-pitch.md)，獲授權的用戶亦可從左側選單開啟。
 
 ## 需要協助
 

@@ -31,6 +31,7 @@ Open **[https://app.visiondoc.ai](https://app.visiondoc.ai)**. Use **EN** or **ä
 ## Common tasks
 
 - [Open a company workspace or redeem a code](invitation-and-code.md)
+- [Restore a previous file version](drive-versions.md) or [send a form to a customer](eform-sharing.md)
 - [Compare documents with the AI Assistant](ask.md)
 - [Submit an expense claim with receipts](expense.md)
 - [Check an invitation email](signing.md) or [verify a signed file](security-centre.md)
@@ -44,11 +45,12 @@ The **Feature previews** section covers the development version. The menu in you
 
 ## The menu
 
-The left menu groups the main tools by task. Optional modules such as [Sales Pitch Deck](sales-pitch.md) appear when enabled.
+The left menu shows the tools available to you. Your company chooses which modules to enable.
 
 | Group | What you will see |
 |---|---|
 | **Overview** | [Dashboard](dashboard.md) (including [AI token usage](ai-usage.md)), [Drive](drive.md) (`Folder`), and [Search](search.md) |
+| **Optional modules** | [Sales Pitch Deck](sales-pitch.md), [Receipt Pack](receipt-pack.md), [Leave](leave.md) and [Tender watch](tender-watch.md) |
 | **Workflow** | Open [Start Workflow](start-workflow.md) or [Inbox & outbox](inbox.md). The [Workflow Store](workflow-store.md) tab, [Workflow Designer (Beta)](workflow-designer.md) and [eForm Engine (Beta)](eform-engine.md) appear where enabled. |
 | **Workspace** | Expand **Signing & Share** for [Signing](signing.md) and [Share management](share-management.md); plus [Rules & triggers](rules.md), [Audit](audit.md), [People & access](people.md), [Security](security.md), and [Settings](settings.md) |
 

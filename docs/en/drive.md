@@ -18,7 +18,7 @@
 
 | Control | What it does |
 |---|---|
-| **Magnifying glass** | [Filter](drive-filter.md) the open folder by filename |
+| **Magnifying glass** | [Filter](drive-filter.md) the open folder by filename or tag |
 | **Default folder view / List View / Grid View** | Switch between table and card view, or save your default — see [List, grid, and custom columns](drive-view.md) |
 | **Modify Column** | Add extracted schema fields (plus `Version`, `Created By`, etc.) directly as columns — see [List, grid, and custom columns](drive-view.md) |
 | **Type** | Sort items by file type — see [Type](drive-sort.md) |
@@ -43,10 +43,17 @@ Tick a file's checkbox (or **right-click** any folder or file) to access documen
 | **Delete** | With write access, select the items and click **Delete** or press the Delete key. Read the list before confirming. The shortcut is inactive while typing or using a dialog. System folders are protected. |
 | **Rename / Rename with AI** | Rename one item, or select two or more processed files to batch-suggest names via **Rename with AI** |
 | **Download / Export ▾** | Download the file (subject to [Watermark](watermark.md) and [PII masking](pii.md)) or export extracted fields to **CSV** / **Excel** |
-| **Permissions / Re-read folder / Ask about these** | Edit folder/file ACLs, re-run OCR/extraction on a folder, or send selected files to **Ask** |
+| **Permissions / Re-read folder / Ask about these** | Edit folder/file ACLs, re-run OCR/extraction on a folder, or send selected files to the [AI Assistant](ask.md) |
 
 ## Check files before taking action
 
 Open [Document security](security-centre.md) above the preview to verify a signed file. Select multiple files to [compare them with the AI Assistant](ask.md). When deleting a folder, check its contents first. Deletion can affect everything inside.
+
+## Before re-reading or deleting files
+
+- **Re-read folder** counts documents in the folder **and all its subfolders**. Check the path and count before choosing **Read them again**. This replaces recognised text, classification, extracted fields and tags with the new results. To review one document, start with its [extracted fields](drive-view.md).
+- If the count lists files without document records, use **Bring files in as documents** if appropriate, then check the scope again. Review the number of unreadable or remaining documents after the run.
+- **Rubbish Bin** holds deleted and retention-expired files. Deleting a file from the bin is permanent. **Purge All**, where available, affects the whole bin. Check [legal holds](retention.md) and permissions if some items remain.
+- To recover an earlier copy of an existing file, use [version history](drive-versions.md).
 
 **Preview** · [Password locks and document groups](drive-preview.md)

@@ -12,13 +12,8 @@
   <figcaption>The magnifying glass on the right of the folder name is Filter.</figcaption>
 </figure>
 
-**Filter** is the magnifying glass on the right of the folder name.
+1. Click the magnifying glass (**Filter**) beside the folder name.
+2. In **Filter by name…**, type part of a filename or tag. For example, enter `2026` to see items with `2026` in either the name or a tag. You can also click a tag next to a file to filter by that tag.
+3. Click **Close** to clear the filter and show the whole folder again.
 
-1. Click it.
-2. Type part of a name in **Filter by name…**.
-3. You only see the names that match.
-4. Click **Close** to see the whole folder again.
-
-**Search files…** on the left does the same thing for this folder. **Search** in the left menu looks through every folder.
-
-You are in **Quotation** and want this year's files. Click the magnifying glass and type `2026`. Click **Close** when you want the rest back.
+**Search files…** above the folder list shares the same filter. Both controls apply to the open folder. To search across folders or look inside documents, use [Search](search.md) in the main menu.

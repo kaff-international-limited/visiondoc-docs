@@ -21,3 +21,12 @@ The inventory is limited to documents you can access. A creation date in Drive c
 - In **Chat history**, star conversations you want to keep before using **Delete all unstarred**. You can also delete one conversation at a time.
 
 Review usage in [AI token usage](ai-usage.md).
+
+## Draft an email from selected documents
+
+1. Select **1–8 documents** in [Drive](drive.md) and choose **Ask about these → Draft email**. This requires AI Assistant, document read and AI email drafting [permissions](permissions.md).
+2. Under **Email instructions**, describe the purpose and tone. You can add recipients in **To**, separated by commas. Select **Generate draft**.
+3. Review the addresses, subject, message and figures against the source files. Changing the selected files clears the draft. Copy it first if you want to keep the wording.
+4. Select **Open default mail app**. If the app does not open or the message is cut short, use **Copy draft** and paste the text into your mail app.
+
+**You send the email from your mail app.** Check the sender account and attach any required files yourself. The download controls are available only when you have permission to download the documents.

@@ -13,6 +13,7 @@
 * [Drive](drive.md)
     * [Filter](drive-filter.md)
     * [List, grid, and custom columns](drive-view.md)
+    * [Compare and restore versions](drive-versions.md)
     * [Online Office editing](drive-online-editing.md)
     * [Type](drive-sort.md)
     * [Paste](drive-paste.md)
@@ -22,7 +23,13 @@
     * [Upload files](drive-upload.md)
 * [Search](search.md)
 * [AI Assistant](ask.md)
+
+## Optional modules
+
 * [Sales Pitch Deck](sales-pitch.md)
+* [Receipt Pack](receipt-pack.md)
+* [Leave](leave.md)
+* [Tender watch](tender-watch.md)
 
 ## Workflow
 
@@ -32,6 +39,7 @@
 * [E-Expense](expense.md)
 * [Application folder](application-folder.md)
 * [eForm Engine (Beta)](eform-engine.md)
+    * [Share a form externally](eform-sharing.md)
 * [E-form designer (Beta)](eform-designer.md)
 * [Workflow designer (Beta)](workflow-designer.md)
 

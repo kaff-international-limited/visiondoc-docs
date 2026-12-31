@@ -13,6 +13,7 @@
 * [文件庫](drive.md)
     * [篩選](drive-filter.md)
     * [清單、格狀與自訂欄位](drive-view.md)
+    * [比較及還原文件版本](drive-versions.md)
     * [線上編輯 Office 文件](drive-online-editing.md)
     * [類型](drive-sort.md)
     * [貼上](drive-paste.md)
@@ -22,7 +23,13 @@
     * [上傳文件](drive-upload.md)
 * [搜尋](search.md)
 * [AI 助手](ask.md)
+
+## 選用模組
+
 * [銷售簡報](sales-pitch.md)
+* [收款文件包](receipt-pack.md)
+* [休假申請](leave.md)
+* [招標監察](tender-watch.md)
 
 ## 工作流程
 
@@ -32,6 +39,7 @@
 * [電子報銷](expense.md)
 * [申請資料夾](application-folder.md)
 * [eForm Engine 電子表單引擎 (Beta)](eform-engine.md)
+    * [分享表格給外部填表人](eform-sharing.md)
 * [電子表單設計器 (Beta)](eform-designer.md)
 * [流程設計器 (Beta)](workflow-designer.md)
 

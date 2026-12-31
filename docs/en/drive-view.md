@@ -48,3 +48,5 @@ Next to every populated extracted field label, VisionDoc displays a color-coded 
 Manual edits (including editing multi-row **array / line-item tables**) apply immediately to the document and survive clicking **Re-extract fields**.
 
 When you change the extraction schema and run **Re-extract fields**, old machine-generated values from the previous schema are cleared. Review the updated fields against the original, including any manual corrections.
+
+To compare a saved copy with the current file, see [Compare and restore versions](drive-versions.md).

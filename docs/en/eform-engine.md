@@ -101,3 +101,9 @@ Use the top toolbar to finish and verify the template:
 5. Open **Export as…** on a record or template to download:
    - **Word (.docx) or PDF** — Choose **Formal document (auto-paginated A4)** for clean multi-page tables with repeating headers and expandable long text, or **Follow Designer canvas positions** for fixed-coordinate form layouts.
    - **JSON** — Exports the portable `visiondoc.eform/1` definition or record data.
+
+## Check a template before sharing
+
+In **Design templates**, open the template and select **History**. Expand **Changes** to see added or removed fields, type changes and AI settings. Choose **Preview** for a read-only view of that revision.
+
+Publishing a new revision invalidates existing guest links. See [Share a form with external respondents](eform-sharing.md) to issue a replacement and set an extraction allowance.

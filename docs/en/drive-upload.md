@@ -21,3 +21,7 @@
 You can also drop files onto the page. They go into the folder you have open.
 
 A filing rule can put a file in a different folder. The page tells you the file name, the folder it went to, and the rule that moved it.
+
+## If the same filename already exists
+
+Choose **Save as New** for two separate files, or **Update Version** to keep the old content in [version history](drive-versions.md). Check the destination folder and filename before deciding.
